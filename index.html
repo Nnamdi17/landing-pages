@@ -1,728 +1,467 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumen Dental Studio — Smile without thinking about it | MAIN PORTFOLIO concept</title>
-<meta name="description" content="A fictional MAIN PORTFOLIO concept for a modern dental studio: gentle check-ups, whitening, aligners and implants, with calm, clear booking.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Court Residences — Book Direct | MAIN PORTFOLIO concept</title>
+<meta name="description" content="Palm Court Residences concept page: furnished short-let apartments booked directly with the host — clear totals, 50% deposit to confirm, no platform fees.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,550&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --teal:#0b6b6e; --teal-deep:#07494d; --aqua:#35b8b2; --aqua-soft:#d9f2ef;
-  --mint:#eef9f7; --ink:#12333a; --muted:#4c6a70; --line:#cfe6e2;
-  --coral:#ff8a6b; --white:#fff; --radius:28px;
-  --shadow:0 24px 60px -24px rgba(7,73,77,.35);
-  --font:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--font);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-html,body{overflow-x:clip}
-@media(max-width:560px){.float-card{left:0}.float-note{right:0}}
-img{display:block;max-width:100%;background:linear-gradient(135deg,#bfe8e2,#7fc9c4 55%,#0b6b6e)}
-.ph{background:linear-gradient(135deg,#cdeee9,#8fd0ca 55%,#0b6b6e);overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:0;background:var(--teal-deep);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 14px 0}
-.skip:focus{left:0}
+:root{--cream:#faf3e7;--cream2:#f3e8d5;--ink:#22301f;--green:#1e4634;--green2:#143325;--terra:#c4552d;--terra2:#a8431f;--sand:#e8d9bd;--mut:#6d7263;--line:#e0d2b8;--err:#b3261e;--r:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;overflow-x:clip;background:var(--cream);color:var(--ink);font:16.5px/1.65 Outfit,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}::selection{background:var(--terra);color:#fff}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--green);color:#fff;padding:.7rem 1rem;font-weight:700;z-index:99}.skip:focus{left:1rem;top:1rem}
 .wrap{width:min(1180px,92%);margin-inline:auto}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.01em}
-h2{font-size:clamp(2rem,4.6vw,3.2rem)}
-h2 em,h1 em{font-style:italic;color:var(--teal)}
-.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--teal)}
-.lede{font-size:1.13rem;color:var(--muted);max-width:34rem}
-.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;
-  padding:.95rem 1.7rem;border-radius:999px;border:2px solid var(--teal);cursor:pointer;font-family:var(--font);font-size:1rem;
-  transition:transform .25s ease,background .25s ease,box-shadow .25s ease;box-shadow:0 14px 30px -14px rgba(11,107,110,.65)}
-.btn:hover{background:var(--teal-deep);transform:translateY(-2px)}
-.btn.ghost{background:transparent;color:var(--teal-deep);box-shadow:none}
-.btn.ghost:hover{background:var(--aqua-soft)}
-.btn .arr{transition:transform .25s ease}
-.btn:hover .arr{transform:translateX(4px)}
-.badge{display:inline-flex;align-items:center;gap:.45rem;background:var(--ink);color:#fff;font-size:.68rem;font-weight:700;
-  letter-spacing:.16em;text-transform:uppercase;padding:.42rem .85rem;border-radius:999px}
-.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
-.brand{text-decoration:none;display:flex;align-items:center;gap:.7rem}
-.brand .mark{width:42px;height:42px;border-radius:50% 50% 50% 12px;background:linear-gradient(140deg,var(--aqua),var(--teal));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:1.3rem;font-style:italic}
-.brand b{font-family:var(--serif);font-size:1.22rem;display:block;line-height:1.05}
-.brand small{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
-.nav-links{display:none;gap:2rem}
-.nav-links a{text-decoration:none;font-weight:500;color:var(--muted)}
-.nav-links a:hover{color:var(--teal-deep)}
-.nav .btn{padding:.65rem 1.3rem}
+h1,h2,h3.serif{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.04;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2.3rem,5.4vw,3.9rem)}h2 em{font-style:italic;color:var(--terra);font-weight:550}
+.eyebrow{font:800 .76rem Outfit,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);margin:0 0 1rem}
+.lede{font-size:1.14rem;color:#46503f;max-width:54ch}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(250,243,231,.92);border:1.5px solid var(--terra);color:var(--terra2);padding:.38rem .85rem;border-radius:999px;font:800 .72rem Outfit,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--terra);color:#fff;border:2px solid var(--terra);padding:.95rem 1.7rem;border-radius:999px;font:700 1rem Outfit,sans-serif;text-decoration:none;cursor:pointer;transition:transform .18s,background .18s;box-shadow:0 10px 24px rgba(196,85,45,.28)}
+.btn:hover{transform:translateY(-2px);background:var(--terra2)}
+.btn.green{background:var(--green);border-color:var(--green);box-shadow:0 10px 24px rgba(30,70,52,.3)}.btn.green:hover{background:var(--green2)}
+.btn.ghost{background:transparent;color:var(--green);border-color:var(--green);box-shadow:none}.btn.ghost:hover{background:var(--green);color:#fff}
+.btn.small{padding:.6rem 1.2rem;font-size:.92rem}
+header{position:absolute;inset:0 0 auto;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 0}
+.logo{text-decoration:none;line-height:1.05}.logo b{font-family:Fraunces,Georgia,serif;font-size:1.6rem;font-weight:650;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.logo small{display:block;font:700 .64rem Outfit,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#ffe9d2;text-shadow:0 1px 8px rgba(0,0,0,.5);margin-top:.2rem}
+.nav nav{display:flex;gap:1.8rem}.nav nav a{color:#fff;text-decoration:none;font-weight:600;text-shadow:0 1px 10px rgba(0,0,0,.55)}.nav nav a:hover{text-decoration:underline;text-underline-offset:5px}
 /* hero */
-.hero{position:relative;background:
-  radial-gradient(640px 420px at 88% -10%,#c9efe9 0,transparent 60%),
-  radial-gradient(520px 380px at -12% 70%,#e3f6f2 0,transparent 60%),var(--mint);
-  padding:3.2rem 0 4.5rem;border-radius:0 0 56px 56px}
-.hero-grid{display:grid;gap:2.6rem;align-items:center}
-.hero h1{font-size:clamp(2.7rem,7.4vw,4.9rem);margin:.9rem 0 1.1rem}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 2rem}
-.hero-points{display:flex;flex-wrap:wrap;gap:.6rem}
-.hero-points span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:500;color:var(--teal-deep)}
-.hero-points span::before{content:"✓ ";color:var(--aqua);font-weight:700}
-.hero-visual{position:relative;justify-self:center;width:min(430px,100%)}
-.arch{border-radius:999px 999px 36px 36px;aspect-ratio:4/5;box-shadow:var(--shadow)}
-.arch img{object-position:center 22%}
-.ring{position:absolute;inset:-22px -22px auto auto;width:150px;height:150px;border:2px dashed var(--aqua);border-radius:50%;opacity:.55;animation:spin 26s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.float-card{position:absolute;left:-8%;bottom:7%;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem 1.15rem;width:min(280px,86%)}
-.float-card .fc-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
-.float-card b{font-family:var(--serif);font-size:1.05rem}
-.float-card .dot{width:10px;height:10px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 5px #dcf6e8;flex:none}
-.float-card p{color:var(--muted);font-size:.88rem;margin:.25rem 0 .7rem}
-.float-card .slots{display:flex;gap:.45rem;flex-wrap:wrap}
-.float-card .slots span{border:1.5px solid var(--line);border-radius:999px;padding:.28rem .75rem;font-size:.83rem;font-weight:600;color:var(--teal-deep)}
-.float-card .slots span:first-child{background:var(--aqua-soft);border-color:var(--aqua)}
-.float-note{position:absolute;right:-4%;top:9%;background:var(--teal-deep);color:#fff;border-radius:18px;padding:.7rem 1rem;font-size:.85rem;box-shadow:var(--shadow);transform:rotate(3deg)}
-.float-note b{display:block;font-family:var(--serif);font-size:1.02rem}
-/* trust bar */
-.trust{padding:2.4rem 0 0}
-.trust-in{border:1.5px dashed var(--aqua);border-radius:var(--radius);padding:1.4rem 1.6rem;display:grid;gap:1rem;background:#fff}
-.trust-in .t-label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--teal)}
-.trust-items{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
-.trust-items div b{font-family:var(--serif);font-size:1.5rem;display:block;color:var(--teal-deep)}
-.trust-items div span{color:var(--muted);font-size:.9rem}
-section{padding:5rem 0}
-.sec-head{max-width:44rem;margin-bottom:2.6rem}
-.sec-head p{color:var(--muted);margin-top:.8rem;font-size:1.05rem}
-/* gallery */
-.gallery{padding-top:4rem}
-.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
-.gal-grid figure{border-radius:999px 999px 24px 24px;aspect-ratio:3/4.1;position:relative}
-.gal-grid figure:nth-child(2){transform:translateY(26px)}
-.gal-grid figcaption{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(255,255,255,.92);
-  padding:.3rem .9rem;border-radius:999px;font-size:.8rem;font-weight:600;color:var(--teal-deep);white-space:nowrap}
-.gal-note{color:var(--muted);font-size:.88rem;margin-top:2.4rem;text-align:center}
-/* concern selector */
-.concern{background:linear-gradient(160deg,var(--teal-deep),var(--teal) 60%,#0e7d80);color:#fff;border-radius:56px;margin-inline:max(3%,calc((100% - 1180px)/2));padding:4.2rem 0;position:relative;overflow:hidden}
-.concern::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:2px dashed rgba(255,255,255,.25);right:-190px;top:-190px}
-.concern .eyebrow{color:#9fe3dc}
-.concern h2 em{color:#ffd9cc}
-.concern .sec-head p{color:#cdeae6}
-.chips{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
-.chip{font-family:var(--font);font-size:1rem;font-weight:600;cursor:pointer;border-radius:999px;padding:.8rem 1.45rem;
-  background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45);transition:all .25s ease}
-.chip:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
-.chip[aria-pressed="true"]{background:#fff;color:var(--teal-deep);border-color:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
-.rec{margin-top:2rem;background:#fff;color:var(--ink);border-radius:var(--radius);padding:1.8rem;display:grid;gap:1.2rem;position:relative;z-index:1;box-shadow:var(--shadow)}
-.rec h3{font-size:1.55rem}
-.rec p{color:var(--muted)}
-.rec ul{list-style:none;display:grid;gap:.45rem}
-.rec li{padding-left:1.6rem;position:relative}
-.rec li::before{content:"✓";position:absolute;left:0;color:var(--aqua);font-weight:700}
-.rec .rec-meta{display:flex;flex-wrap:wrap;gap:.5rem}
-.rec .rec-meta span{background:var(--aqua-soft);color:var(--teal-deep);border-radius:999px;padding:.32rem .9rem;font-size:.85rem;font-weight:600}
-.rec .btn{justify-self:start}
-/* treatments */
-.treat-grid{display:grid;gap:1.3rem}
-.treat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
-.treat:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.treat .ph{aspect-ratio:16/10}
-.treat .ph img{transition:transform .6s ease}
-.treat:hover .ph img{transform:scale(1.06)}
-.treat-body{padding:1.5rem}
-.treat-body .tag{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--teal)}
-.treat-body h3{font-size:1.45rem;margin:.35rem 0 .5rem}
-.treat-body p{color:var(--muted);font-size:.96rem}
-.treat-body .foot{display:flex;justify-content:space-between;align-items:center;margin-top:1.1rem;gap:.8rem}
-.treat-body .foot span{font-size:.88rem;color:var(--muted)}
-.treat-body .foot a{font-weight:700;color:var(--teal);text-decoration:none}
-.treat-body .foot a:hover{text-decoration:underline}
-/* journey */
-.journey{background:var(--mint);border-radius:56px;margin-inline:max(3%,calc((100% - 1180px)/2));padding:4.2rem 0}
-.steps{display:grid;gap:1.3rem;counter-reset:step}
-.step{background:#fff;border-radius:var(--radius);padding:2rem 1.7rem;position:relative;overflow:hidden}
-.step::before{counter-increment:step;content:"0" counter(step);font-family:var(--serif);font-style:italic;font-size:3.4rem;
-  color:var(--aqua-soft);position:absolute;top:.4rem;right:1.2rem;line-height:1}
-.step h3{font-size:1.35rem;margin-bottom:.55rem;position:relative}
-.step p{color:var(--muted);position:relative}
-.step .when{display:inline-block;margin-top:1rem;background:var(--aqua-soft);color:var(--teal-deep);font-weight:600;font-size:.85rem;padding:.3rem .9rem;border-radius:999px}
-/* calm band */
-.calm{display:grid;gap:2.4rem;align-items:center}
-.calm .ph{border-radius:36px 999px 36px 36px;aspect-ratio:4/3.4;box-shadow:var(--shadow)}
-.calm ul{list-style:none;display:grid;gap:.9rem;margin-top:1.4rem}
-.calm li{display:flex;gap:.9rem;align-items:flex-start}
-.calm li b{display:block}
-.calm li span{color:var(--muted)}
-.calm .ico{flex:none;width:38px;height:38px;border-radius:50% 50% 50% 10px;background:var(--aqua-soft);display:grid;place-items:center;color:var(--teal-deep);font-weight:700}
-/* FAQ */
-.faq-list{display:grid;gap:.8rem;max-width:52rem}
-.faq{border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}
-.faq button{width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:var(--font);font-size:1.05rem;font-weight:600;
-  color:var(--ink);padding:1.15rem 1.4rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.faq button .plus{flex:none;width:30px;height:30px;border-radius:50%;background:var(--aqua-soft);color:var(--teal-deep);display:grid;place-items:center;font-size:1.15rem;transition:transform .3s ease}
-.faq.open button .plus{transform:rotate(45deg)}
-.faq .panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
-.faq .panel p{padding:0 1.4rem 1.25rem;color:var(--muted)}
-/* booking */
-.book{background:linear-gradient(155deg,#e7f6f3,#f7fcfb);border-radius:56px 56px 0 0;padding:5rem 0 6rem}
-.book-grid{display:grid;gap:2.6rem}
-.book-copy ul{list-style:none;margin-top:1.5rem;display:grid;gap:.7rem;color:var(--muted)}
-.book-copy li::before{content:"✓ ";color:var(--teal);font-weight:700}
-form{background:#fff;border-radius:32px;box-shadow:var(--shadow);padding:2rem;display:grid;gap:1.05rem}
-form h3{font-size:1.5rem}
-form .sub{color:var(--muted);font-size:.94rem;margin-top:-.6rem}
-.field{display:grid;gap:.35rem}
-.field label{font-weight:600;font-size:.92rem}
-.field input,.field select{font-family:var(--font);font-size:1rem;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:14px;background:#fbfefd;color:var(--ink);width:100%}
-.field input:focus,.field select:focus{outline:3px solid var(--aqua-soft);border-color:var(--teal)}
-.field .err{color:#b3261e;font-size:.85rem;display:none}
-.field.invalid input,.field.invalid select{border-color:#b3261e}
-.field.invalid .err{display:block}
-.form-row{display:grid;gap:1.05rem}
-form .btn{justify-content:center;width:100%}
-.form-note{font-size:.85rem;color:var(--muted);text-align:center}
-.success{display:none;background:#fff;border-radius:32px;box-shadow:var(--shadow);padding:2.6rem 2rem;text-align:center}
-.success.show{display:block}
-.success .tick{width:72px;height:72px;margin:0 auto 1.2rem;border-radius:50% 50% 50% 16px;background:var(--aqua-soft);display:grid;place-items:center;font-size:2rem;color:var(--teal-deep)}
-.success h3{font-size:1.7rem;margin-bottom:.6rem}
-.success p{color:var(--muted);max-width:26rem;margin:0 auto 1.4rem}
-footer{background:var(--teal-deep);color:#cdeae6;padding:3rem 0 7.5rem}
-.foot-grid{display:grid;gap:1.6rem}
-footer b{color:#fff;font-family:var(--serif);font-size:1.2rem}
-footer a{color:#9fe3dc}
-footer .fine{font-size:.85rem;opacity:.85;max-width:44rem}
-/* sticky mobile CTA */
-.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:.6rem;align-items:center;
-  background:rgba(7,73,77,.96);backdrop-filter:blur(10px);border-radius:22px;padding:.7rem .7rem .7rem 1.2rem;box-shadow:var(--shadow);
-  transition:transform .35s ease,opacity .35s ease}
-.sticky-cta p{color:#fff;font-size:.9rem;line-height:1.3;flex:1}
-.sticky-cta p b{display:block;font-family:var(--serif);font-size:1rem}
-.sticky-cta .btn{background:var(--coral);border-color:var(--coral);color:#3d1408;padding:.75rem 1.25rem;box-shadow:none;white-space:nowrap}
-.sticky-cta.hide{transform:translateY(140%);opacity:0;pointer-events:none}
-/* reveal */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media(min-width:720px){
-  .nav-links{display:flex}
-  .trust-items{grid-template-columns:repeat(4,1fr)}
-  .treat-grid{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(3,1fr)}
-  .form-row{grid-template-columns:1fr 1fr}
-  .sticky-cta{display:none}
-  footer{padding-bottom:3rem}
-}
-@media(min-width:980px){
-  .hero-grid{grid-template-columns:1.08fr .92fr}
-  .hero{padding:4.6rem 0 6rem}
-  .treat-grid{grid-template-columns:repeat(4,1fr)}
-  .calm{grid-template-columns:1fr 1fr}
-  .book-grid{grid-template-columns:.92fr 1.08fr;align-items:start}
-  .rec{grid-template-columns:1.3fr .7fr;align-items:center}
-  .foot-grid{grid-template-columns:1fr 1fr;align-items:start}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
-}
+.hero{position:relative;background:linear-gradient(130deg,#7a4a2c,#2c4634);color:#fff}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(88deg,rgba(16,32,22,.86) 0%,rgba(16,32,22,.55) 52%,rgba(16,32,22,.12) 100%),linear-gradient(0deg,rgba(16,32,22,.55),transparent 45%)}
+.hero-in{position:relative;z-index:2;padding:9.5rem 0 0}
+.hero h1{font-size:clamp(3rem,8.5vw,6.2rem);max-width:11ch}.hero h1 em{font-style:italic;color:#f6c177;font-weight:550}
+.hero .lede{color:#f1e9d8;margin-top:1.3rem}
+.hero-trust{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.hero-trust span{background:rgba(250,243,231,.14);border:1px solid rgba(250,243,231,.45);backdrop-filter:blur(6px);border-radius:999px;padding:.45rem 1rem;font-size:.92rem;font-weight:600}
+/* booking widget */
+.widget{position:relative;z-index:5;background:#fffdf8;border-radius:24px;box-shadow:0 30px 60px rgba(34,48,31,.28);padding:1.8rem;margin:3.2rem 0 -4.2rem;color:var(--ink)}
+.widget h2{font-size:1.65rem}.widget .w-sub{color:var(--mut);margin:.35rem 0 1.4rem;font-size:.96rem}
+.w-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:1rem;align-items:end}
+label{font:700 .82rem Outfit,sans-serif;letter-spacing:.06em;text-transform:uppercase;display:block;color:var(--green)}
+label input,label select,label textarea{margin-top:.45rem;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:.85rem 1rem;font:inherit;font-weight:500;color:var(--ink);text-transform:none;letter-spacing:0}
+label input:focus,label select:focus,label textarea:focus{border-color:var(--terra);outline:none;box-shadow:0 0 0 3px rgba(196,85,45,.18)}
+.stepper{display:flex;align-items:center;gap:.4rem;margin-top:.45rem}
+.stepper button{width:46px;height:52px;border-radius:13px;border:1.5px solid var(--line);background:#fff;font-size:1.3rem;cursor:pointer;color:var(--green);font-weight:700}
+.stepper button:hover{border-color:var(--terra);color:var(--terra)}
+.stepper output{flex:1;text-align:center;font-weight:800;font-size:1.15rem}
+.w-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.5rem;background:var(--cream);border:1.5px dashed var(--sand);border-radius:16px;padding:1.2rem 1.4rem}
+.w-summary div span{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.w-summary div b{font-family:Fraunces,Georgia,serif;font-size:1.45rem;font-weight:650;color:var(--green)}
+.w-summary .due b{color:var(--terra)}
+.w-note{margin:1rem 0 0;font-size:.93rem;color:#46503f}.w-note strong{color:var(--green)}
+.w-err{display:none;color:var(--err);font-weight:600;margin-top:.8rem}.w-err.show{display:block}
+/* perks */
+.perks{padding:7.5rem 0 1rem}
+.perks-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.perk{background:#fffdf8;border:1px solid var(--line);border-radius:var(--r);padding:1.5rem}
+.perk .ic{width:46px;height:46px;border-radius:14px;background:var(--cream2);color:var(--terra);display:grid;place-items:center;margin-bottom:.9rem}
+.perk h3{margin:0 0 .35rem;font-size:1.08rem}.perk p{margin:0;color:var(--mut);font-size:.94rem}
+section{padding:5.5rem 0}.sec-head{max-width:740px;margin-bottom:2.8rem}.sec-head p{color:var(--mut)}
+/* polaroid units */
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;align-items:start}
+.unit{background:#fffdf8;padding:.9rem .9rem 1.6rem;border-radius:10px;box-shadow:0 22px 44px rgba(34,48,31,.16);transition:transform .3s}
+.unit:nth-child(1){transform:rotate(-2deg)}.unit:nth-child(2){transform:rotate(1.4deg) translateY(26px)}.unit:nth-child(3){transform:rotate(-1deg)}
+.unit:hover{transform:rotate(0) translateY(-6px)}
+.unit .ph{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(140deg,#c98a5a,#5d7a5e)}
+.unit img{width:100%;height:100%;object-fit:cover}
+.unit .rate{position:absolute;left:.8rem;bottom:.8rem;background:rgba(20,51,37,.92);color:#fff;border-radius:999px;padding:.4rem .9rem;font-weight:700;font-size:.92rem}
+.unit .rate small{font-weight:500;opacity:.8}
+.unit-body{padding:1.3rem .6rem 0}
+.unit-body h3{font-family:Fraunces,Georgia,serif;font-size:1.7rem;margin:0;font-weight:650}
+.unit-body .sleeps{color:var(--terra);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:.3rem 0 .6rem}
+.unit-body p{color:var(--mut);margin:0 0 1rem;font-size:.96rem}
+.amen{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.3rem}
+.amen span{display:inline-flex;align-items:center;gap:.4rem;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:.32rem .75rem;font-size:.85rem;font-weight:600;color:var(--green)}
+.amen svg{color:var(--terra);flex:none}
+.rate-terms{color:var(--mut);font-size:.9rem;margin-top:3.4rem;border:1px dashed #c9b489;border-radius:12px;padding:.9rem 1.1rem;background:#fffdf8}
+/* editorial split */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center}
+.collage{position:relative;min-height:520px}
+.collage img{position:absolute;object-fit:cover;border-radius:16px;box-shadow:0 24px 48px rgba(34,48,31,.25);background:linear-gradient(140deg,#c98a5a,#5d7a5e)}
+.collage .a{width:72%;height:74%;left:0;top:0}
+.collage .b{width:52%;height:56%;right:0;top:16%;border:8px solid var(--cream)}
+.collage .c{width:46%;height:44%;left:8%;bottom:0;border:8px solid var(--cream)}
+.steps{display:grid;gap:1.4rem;margin-top:2rem}
+.step{display:flex;gap:1.1rem}.step .n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-size:1.25rem}
+.step h3{margin:.35rem 0 .25rem;font-size:1.15rem}.step p{margin:0;color:var(--mut)}
+/* form */
+.book{display:grid;grid-template-columns:1fr 1.05fr;gap:3.5rem;align-items:start}
+.wa-card{background:var(--green);color:#eef4e6;border-radius:var(--r);padding:1.8rem;margin-top:2rem}
+.wa-card h3{font-family:Fraunces,Georgia,serif;font-size:1.55rem;margin:0 0 .5rem;color:#fff}
+.wa-card p{margin:0 0 1.2rem;color:#cfe0cd}
+.btn.wa{background:#25d366;border-color:#25d366;color:#0b2e1a;box-shadow:none}.btn.wa:hover{background:#1fb857}
+form{background:#fffdf8;border:1px solid var(--line);border-radius:24px;padding:2.4rem;box-shadow:16px 16px 0 var(--sand)}
+form h3{font-family:Fraunces,Georgia,serif;font-size:1.9rem;margin:0 0 .4rem;font-weight:650}
+form .sub{color:var(--mut);margin:0 0 1.6rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{margin-bottom:1rem}.field .hint{font-size:.82rem;color:var(--mut);text-transform:none;letter-spacing:0;font-weight:400}
+.field [aria-invalid="true"]{border-color:var(--err)}
+.err{display:none;color:var(--err);font-size:.87rem;font-weight:600;margin-top:.35rem;text-transform:none;letter-spacing:0}
+.err.show{display:block}
+.form-success{display:none;background:#e9f4e4;border:1.5px solid var(--green);border-radius:14px;padding:1.1rem 1.2rem;margin-top:1.2rem}
+.form-success.show{display:block}.form-success strong{color:var(--green)}
+.form-note{color:var(--mut);font-size:.88rem;margin:1rem 0 0}
+.proof{border:1.5px dashed #c9b489;border-radius:var(--r);padding:2rem;color:var(--mut);background:#fffdf8;margin-top:2rem}
+.proof b{color:var(--green)}
+/* faq */
+.faq-item{border-bottom:1.5px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;color:var(--ink);text-align:left;padding:1.35rem .2rem;font:700 1.12rem Outfit,sans-serif;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .chev{color:var(--terra);font-size:1.5rem;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 .2rem 1.4rem;color:var(--mut);max-width:72ch}.faq-a.open{display:block}
+.final{background:var(--green2);color:#f3ecd9;text-align:center;padding:6.5rem 0;border-radius:36px 36px 0 0}
+.final h2{color:#fff}.final h2 em{color:#f6c177}
+.final p{color:#cfe0cd;margin:1.2rem auto 2rem;max-width:54ch}
+footer{background:var(--green2);color:#b9cdb4;padding:2.4rem 0 7rem;font-size:.94rem;border-top:1px solid rgba(255,255,255,.14)}
+.foot{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between}.foot a{color:#f6c177}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(250,243,231,.95);backdrop-filter:blur(10px);border-top:2px solid var(--terra);padding:.75rem 4%;display:none;align-items:center;justify-content:space-between;gap:1rem}
+.sticky-bar b{font-family:Fraunces,Georgia,serif;font-size:1.05rem;line-height:1.15}.sticky-bar b span{display:block;font:700 .72rem Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:980px){.nav nav{display:none}.w-grid{grid-template-columns:1fr 1fr}.perks-row{grid-template-columns:1fr 1fr}.units{grid-template-columns:1fr;max-width:480px;margin-inline:auto}.unit:nth-child(2){transform:rotate(1.4deg)}.split,.book{grid-template-columns:1fr}.collage{min-height:420px}.w-summary{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.sticky-bar{display:flex}.form-row,.w-grid{grid-template-columns:1fr}section{padding:4rem 0}.perks{padding-top:6.5rem}form{padding:1.6rem;box-shadow:8px 8px 0 var(--sand)}.hero-in{padding-top:8rem}.widget{padding:1.3rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.unit{transition:none}*{transition:none!important}}
 
-/* ===== design elevation pass ===== */
-::selection{background:var(--aqua-soft);color:var(--teal-deep)}
-h1,h2,h3{text-wrap:balance}
-p{text-wrap:pretty}
-section{padding:clamp(3.6rem,7vw,5.4rem) 0}
-.sec-head{margin-bottom:clamp(2rem,4vw,3rem)}
-/* AA contrast: aqua stays decorative, teal carries small glyphs/text */
-.hero-points span::before,.rec li::before,.book-copy li::before{color:var(--teal)}
-/* hero: editorial underline flourish + offset arch frame (layered composition) */
-.hero h1 em{background:linear-gradient(transparent 82%,#ffd9cc 82%,#ffd9cc 96%,transparent 96%)}
-.arch{outline:1.5px solid rgba(11,107,110,.35);outline-offset:12px}
-.float-card{border:1px solid var(--line)}
-.hero-visual img,.gal-grid img,.treat .ph img,.calm img{filter:saturate(1.05) contrast(1.03)}
-/* gallery: framed arches, caption lifts on hover */
-.gal-grid figure{outline:1.5px solid transparent;outline-offset:6px;transition:outline-color .3s ease,transform .3s ease}
-.gal-grid figure:hover{outline-color:rgba(53,184,178,.65)}
-.gal-grid figcaption{box-shadow:0 10px 24px -12px rgba(7,73,77,.45)}
-/* treatments: repeat the arch signature inside each card instead of generic rectangles */
-.treat{padding-top:.7rem}
-.treat .ph{margin:0 .7rem;border-radius:999px 999px 20px 20px;aspect-ratio:16/11}
-.treat-body .tag{display:inline-flex;align-items:center;gap:.55rem}
-.treat-body .tag::before{content:"";width:22px;height:2px;background:var(--coral)}
-.treat-body .foot a{display:inline-block;transition:transform .2s ease}
-.treat:hover .foot a{transform:translateX(4px)}
-/* journey: staggered rhythm on desktop, accent arc per step */
-.step{border-top:4px solid var(--aqua-soft);transition:transform .25s ease,border-color .25s ease}
-.step:hover{transform:translateY(-5px);border-top-color:var(--aqua)}
-@media(min-width:720px){.steps .step:nth-child(2){transform:translateY(22px)}
-  .steps .step:nth-child(2):hover{transform:translateY(17px)}
-  .journey{padding-bottom:calc(4.2rem + 22px)}}
-/* trust: hairline rhythm */
-@media(min-width:720px){.trust-items div+div{border-left:1px solid var(--line);padding-left:1.2rem}}
-.chip:active{transform:scale(.97)}
-.faq{transition:border-color .2s ease,box-shadow .2s ease}
-.faq:hover{border-color:var(--aqua);box-shadow:0 14px 32px -20px rgba(7,73,77,.4)}
+/* DESIGN-ELEVATION: editorial hospitality; contrast-corrected palette */
+:root{--mut:#5c6152;--terra:#ad4520;--terra2:#8f3a1a;--ease:cubic-bezier(.22,1,.36,1);--sec:clamp(4.25rem,8vw,6.5rem)}
+section{padding:var(--sec) 0}
+.eyebrow{display:flex;align-items:center;gap:.9rem;color:var(--terra2)}
+.eyebrow::after{content:"";height:1.5px;width:52px;background:var(--terra);flex:none}
+#units .eyebrow::before{content:"01 ·"}#how .eyebrow::before{content:"02 ·"}
+#book .eyebrow::before{content:"03 ·"}#faq .eyebrow::before{content:"04 ·"}
+.sec-head{margin-bottom:3.25rem}.sec-head p{font-size:1.05rem;line-height:1.7;max-width:58ch;margin-top:1.1rem}
+.btn{transition:transform .25s var(--ease),background .25s,box-shadow .25s,color .25s}
 .btn:active{transform:translateY(0) scale(.985)}
-.calm li .ico{transition:transform .25s ease}
-.calm li:hover .ico{transform:rotate(-6deg) scale(1.1)}
-@media (prefers-reduced-motion:reduce){.treat:hover,.step:hover,.steps .step:nth-child(2),.calm li:hover .ico{transform:none}}
+.hero-img{object-position:center 38%}
+.hero h1{letter-spacing:-.015em}
+.hero-side{position:absolute;z-index:2;right:1.6rem;top:34%;transform:rotate(180deg);writing-mode:vertical-rl;font:800 .72rem Outfit,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:rgba(250,243,231,.85);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.widget{border-top:6px solid var(--terra);padding:2.1rem}
+.w-summary .due{background:#f7e3d3;border-radius:12px;padding:.7rem .9rem;margin:-.7rem -.9rem}
+.perks-row{counter-reset:perk}
+.perk{counter-increment:perk;position:relative;border-radius:22px;padding:1.7rem;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.perk::after{content:"0" counter(perk);position:absolute;top:1.2rem;right:1.3rem;font-family:Fraunces,Georgia,serif;font-style:italic;color:#b98a5e;font-size:1.05rem}
+.perk:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(34,48,31,.13)}
+.perk .ic{border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--sand)}
+.unit{position:relative;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.unit::before{content:"";position:absolute;z-index:4;top:-13px;left:50%;transform:translateX(-50%) rotate(-3deg);width:96px;height:26px;background:rgba(232,217,189,.88);border-inline:1px dashed rgba(160,130,80,.5);box-shadow:0 2px 6px rgba(34,48,31,.12)}
+.unit:hover{box-shadow:0 34px 60px rgba(34,48,31,.22)}
+.unit img{object-position:center 40%}
+.unit-body h3{letter-spacing:-.01em}
+.amen span{padding:.38rem .8rem}
+.collage img.a{object-position:center 40%}
+.collage img.b{transform:rotate(2deg)}
+.collage img.c{transform:rotate(-1.6deg)}
+.collage-tag{position:absolute;z-index:3;right:4%;bottom:6%;transform:rotate(-4deg);background:var(--terra);color:#fff;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.05rem;padding:.55rem 1.1rem;border-radius:999px;box-shadow:0 14px 28px rgba(34,48,31,.3)}
+.steps{position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:26px;bottom:26px;width:1.5px;background:repeating-linear-gradient(180deg,#c9b489 0 5px,transparent 5px 11px)}
+.step{position:relative}
+.step .n{box-shadow:0 0 0 6px var(--cream2)}
+form{border-radius:26px}
+.faq-q{transition:color .2s,padding-left .25s var(--ease)}
+.faq-q:hover{color:var(--terra2);padding-left:.6rem}
+.final{padding:7.5rem 0;position:relative;overflow:hidden}
+.final::before{content:"Palm Court";position:absolute;inset:auto 0 -1.5rem;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:550;font-size:clamp(5rem,16vw,13rem);line-height:.85;color:transparent;-webkit-text-stroke:1.5px rgba(246,193,119,.22);pointer-events:none;white-space:nowrap}
+.final .wrap{position:relative;z-index:2}
+.sticky-bar{padding:.75rem 4% calc(.75rem + env(safe-area-inset-bottom));box-shadow:0 -14px 34px rgba(34,48,31,.16)}
+@media(max-width:980px){.hero-side{display:none}}
+@media(max-width:640px){.widget{padding:1.4rem}.perk{padding:1.4rem}.collage-tag{font-size:.92rem}}
+
 </style>
 </head>
 <body>
-<a class="skip" href="#book">Skip to booking form</a>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#" aria-label="Lumen Dental Studio — home">
-      <span class="mark" aria-hidden="true">L</span>
-      <span><b>Lumen Dental Studio</b><small>Gentle modern dentistry</small></span>
-    </a>
-    <nav class="nav-links" aria-label="Page sections">
-      <a href="#concern">Your concern</a><a href="#treatments">Treatments</a>
-      <a href="#journey">First visit</a><a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn" href="#book">Book a check-up</a>
-  </div>
-</header>
-
+<a class="skip" href="#book">Skip to enquiry form</a>
+<header><div class="wrap nav">
+  <a class="logo" href="../"><b>Palm Court</b><small>Residences · Book direct</small></a>
+  <nav aria-label="Page sections"><a href="#units">Apartments</a><a href="#how">How it works</a><a href="#faq">House rules &amp; FAQ</a></nav>
+  <a class="btn small" href="#widget">Check availability</a>
+</div></header>
 <main>
-<!-- HERO -->
-<section class="hero" style="padding-top:3.2rem">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="badge" style="font-size:.6rem;padding:.32rem .7rem">MAIN PORTFOLIO concept</span>
-      <p class="eyebrow" style="margin-top:1.2rem">New patients welcome · Now booking</p>
-      <h1>Smile without <em>thinking</em> about it.</h1>
-      <p class="lede">No lectures, no surprises, no being rushed into a chair. Tell us what is bothering you, we explain every option in plain language, and you decide — at your pace.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#book">Book my check-up <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="#concern">What&rsquo;s your smile concern?</a>
+<section class="hero" style="padding:0">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80" alt="Bright furnished apartment living room with sofa and large windows" fetchpriority="high">
+  <p class="hero-side" aria-hidden="true">Book direct · Abuja</p>
+  <div class="wrap hero-in">
+    <span class="badge">MAIN PORTFOLIO concept</span>
+    <h1 style="margin-top:1.4rem">Stay somewhere that feels <em>looked after.</em></h1>
+    <p class="lede">Furnished apartments for work trips and family stays, booked directly with your host — clear totals before you pay, fast replies, and check-in sorted before you travel.</p>
+    <div class="hero-trust"><span>✓ Best rate when you book direct</span><span>✓ Total shown upfront</span><span>✓ Self check-in</span><span>✓ Host support throughout</span></div>
+
+    <div class="widget" id="widget">
+      <h2>Check your dates</h2>
+      <p class="w-sub">Pick an apartment and your dates — see the full total and the deposit that confirms your stay, before you enquire.</p>
+      <div class="w-grid">
+        <label>Apartment
+          <select id="wUnit">
+            <option value="0">The Palm Suite — 1 bed · ₦85,000/night</option>
+            <option value="1">The Courtyard Flat — 2 bed · ₦120,000/night</option>
+            <option value="2">The Penthouse Terrace — 3 bed · ₦165,000/night</option>
+          </select></label>
+        <label>Check-in<input type="date" id="wIn"></label>
+        <label>Check-out<input type="date" id="wOut"></label>
+        <div><label id="guestsLabel">Guests</label>
+          <div class="stepper" role="group" aria-labelledby="guestsLabel">
+            <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
+            <output id="gOut" aria-live="polite">2</output>
+            <button type="button" id="gPlus" aria-label="More guests">+</button>
+          </div></div>
       </div>
-      <div class="hero-points" aria-label="What to expect">
-        <span>Plan agreed before treatment</span>
-        <span>Anxious patients welcome</span>
-        <span>Costs explained up front</span>
+      <p class="w-err" id="wErr" role="alert"></p>
+      <div class="w-summary" aria-live="polite">
+        <div><span id="sumNightsLabel">Your stay</span><b id="sumNights">Select dates</b></div>
+        <div><span>Total (incl. cleaning)</span><b id="sumTotal">—</b></div>
+        <div class="due"><span>50% deposit to confirm</span><b id="sumDeposit">—</b></div>
+        <div><span>Balance on arrival</span><b id="sumBalance">—</b></div>
       </div>
-    </div>
-    <div class="hero-visual reveal">
-      <div class="ring" aria-hidden="true"></div>
-      <div class="ph arch">
-        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80" alt="A woman smiling brightly" fetchpriority="high">
-      </div>
-      <div class="float-note" aria-hidden="true"><b>First visit</b>gentle &amp; unhurried</div>
-      <div class="float-card" aria-hidden="true">
-        <div class="fc-top"><b>Next check-up slots</b><span class="dot"></span></div>
-        <p>Morning, afternoon and evening appointments — pick a time that suits you.</p>
-        <div class="slots"><span>Morning</span><span>Afternoon</span><span>Evening</span></div>
-      </div>
+      <p class="w-note"><strong>Booking confirmed only once deposit is paid.</strong> Availability is confirmed on enquiry — send your dates below and we reply with availability and a payment link.</p>
+      <p style="margin:1.3rem 0 0"><button class="btn green" id="wCta" type="button">Enquire with these dates →</button></p>
     </div>
   </div>
 </section>
 
-<!-- OUR APPROACH -->
-<div class="wrap trust reveal">
-  <div class="trust-in" aria-label="How we work">
-    <span class="t-label">How we work</span>
-    <div class="trust-items">
-      <div><b>Plain language</b><span>Every option explained before you decide</span></div>
-      <div><b>Written plan</b><span>Fees agreed before treatment begins</span></div>
-      <div><b>Your pace</b><span>No treatment without your OK</span></div>
-      <div><b>Raise a hand</b><span>We stop, immediately, every time</span></div>
-    </div>
+<div class="perks"><div class="wrap">
+  <div class="perks-row">
+    <article class="perk reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M17 6.5c-.8-1.2-2.6-2-5-2-3 0-5 1.6-5 3.8 0 5.4 10 2.6 10 7.4 0 2.2-2.2 3.8-5 3.8-2.6 0-4.4-1-5.2-2.4"/></svg></div><h3>Best rate, direct</h3><p>No platform service fees added on top — the direct total is the total you pay.</p></article>
+    <article class="perk reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Check-in from 2:00pm</h3><p>Arriving earlier or landing late? Tell us when you enquire and we will do our best to work around your travel.</p></article>
+    <article class="perk reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Confirmed means confirmed</h3><p>Your dates are locked once your 50% deposit is paid, with written confirmation.</p></article>
+    <article class="perk reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></div><h3>A host, not a call centre</h3><p>Message the same team before, during and after your stay.</p></article>
   </div>
-</div>
+</div></div>
 
-<!-- SMILE GALLERY -->
-<section class="gallery">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">The goal</p>
-      <h2>Smiles that look like <em>you</em>, on your best day.</h2>
-      <p>Natural, healthy, never overdone. Whatever brings you in — pain, a gap, a shade too yellow — the aim is the same: you stop hiding your smile in photos.</p>
-    </div>
-    <div class="gal-grid">
-      <figure class="ph reveal"><img src="https://images.pexels.com/photos/3402510/pexels-photo-3402510.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Portrait of a woman smiling broadly, showing her teeth" loading="lazy"><figcaption>Natural, confident smiles</figcaption></figure>
-      <figure class="ph reveal"><img src="https://images.pexels.com/photos/6605267/pexels-photo-6605267.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Portrait of a man smiling broadly, showing his teeth" loading="lazy"><figcaption>Relaxed, healthy smiles</figcaption></figure>
-      <figure class="ph reveal"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="Portrait of a woman smiling softly" loading="lazy"><figcaption>Smiles that feel like you</figcaption></figure>
-    </div>
-    <p class="gal-note">A healthy smile looks different on everyone — we plan around yours, not a template.</p>
+<section id="units"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">The apartments</p><h2>Three ways to <em>stay</em></h2>
+  <p>Every unit: fast Wi-Fi, a proper workspace, an equipped kitchen and fresh linen. Rates below include utilities; cleaning is added once per stay and shown in your total.</p></div>
+  <div class="units" id="unitCards"></div>
+  <p class="rate-terms">Your quote is confirmed on enquiry before any payment: nightly rate × nights, plus one cleaning fee per stay. A 50% deposit confirms your dates; the balance is settled on arrival.</p>
+</div></section>
+
+<section id="how" style="background:var(--cream2)"><div class="wrap split">
+  <div class="collage reveal">
+    <img class="a" src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80" alt="Open-plan living room with a tan leather sofa and kitchen behind" loading="lazy">
+    <img class="b" src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80" alt="Elegant living room with pale sofas, wall-mounted TV and large windows" loading="lazy">
+    <img class="c" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Bright living room with a cream corner sofa and round coffee table" loading="lazy">
+      <span class="collage-tag" aria-hidden="true">looked after, indeed</span>
   </div>
-</section>
-
-<!-- SIGNATURE: CONCERN SELECTOR -->
-<section class="concern" id="concern" aria-labelledby="concern-h">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Start here · 10 seconds</p>
-      <h2 id="concern-h">What&rsquo;s your <em>smile concern?</em></h2>
-      <p>Tap the one that sounds like you. We will show you the sensible first step — and pre-fill your booking so you do not have to explain it twice.</p>
-    </div>
-    <div class="chips reveal" role="group" aria-label="Choose your smile concern">
-      <button type="button" class="chip" data-concern="pain" aria-pressed="false">✕ It hurts</button>
-      <button type="button" class="chip" data-concern="crooked" aria-pressed="false">↗ Crooked teeth</button>
-      <button type="button" class="chip" data-concern="yellow" aria-pressed="false">◐ Yellow / dull</button>
-      <button type="button" class="chip" data-concern="missing" aria-pressed="false">○ Missing tooth</button>
-      <button type="button" class="chip" data-concern="checkup" aria-pressed="true">✓ Just a check-up</button>
-    </div>
-    <div class="rec reveal" aria-live="polite">
-      <div>
-        <h3 id="rec-title">A calm new-patient check-up</h3>
-        <p id="rec-body">The best place to start. A gentle examination, a clear picture of your oral health, and an honest plan — only if you need one.</p>
-        <ul id="rec-list"></ul>
-      </div>
-      <div>
-        <div class="rec-meta" id="rec-meta"></div>
-        <p style="margin:1rem 0"><a class="btn" href="#book" id="rec-cta">Book this visit <span class="arr" aria-hidden="true">→</span></a></p>
-        <p style="font-size:.85rem;color:var(--muted)">Your choice is pre-filled in the form below. Nothing is booked until the studio confirms with you.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TREATMENTS -->
-<section id="treatments">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Treatments</p>
-      <h2>Everything your smile needs, <em>under one roof.</em></h2>
-      <p>Four core services, explained honestly. Prices below are starting points; your exact fee is confirmed in writing after examination.</p>
-    </div>
-    <div class="treat-grid">
-      <article class="treat reveal">
-        <div class="ph"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80" alt="Dentist examining a patient in a bright clinic" loading="lazy"></div>
-        <div class="treat-body">
-          <span class="tag">Start here</span><h3>Check-up &amp; clean</h3>
-          <p>A thorough, gentle examination and polish, with photos of your own teeth so you can see exactly what we see.</p>
-          <div class="foot"><span>From $89 · 45 min</span><a href="#book" data-interest="Check-up & clean">Book →</a></div>
-        </div>
-      </article>
-      <article class="treat reveal">
-        <div class="ph"><img src="https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Close-up of a bright white smile" loading="lazy"></div>
-        <div class="treat-body">
-          <span class="tag">Brighten</span><h3>Teeth whitening</h3>
-          <p>Professional whitening planned around your enamel and sensitivity — brighter, still unmistakably you.</p>
-          <div class="foot"><span>$349 · 60 min</span><a href="#book" data-interest="Teeth whitening">Book →</a></div>
-        </div>
-      </article>
-      <article class="treat reveal">
-        <div class="ph"><img src="https://images.pexels.com/photos/11887613/pexels-photo-11887613.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Woman holding a clear dental aligner in front of her smile" loading="lazy"></div>
-        <div class="treat-body">
-          <span class="tag">Straighten</span><h3>Clear aligners</h3>
-          <p>Discreet, removable straightening with a digital preview of your future smile before you commit.</p>
-          <div class="foot"><span>From $2,450</span><a href="#book" data-interest="Clear aligners">Book →</a></div>
-        </div>
-      </article>
-      <article class="treat reveal">
-        <div class="ph"><img src="https://images.pexels.com/photos/4687905/pexels-photo-4687905.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dental implant model showing the implant screw between two teeth" loading="lazy"></div>
-        <div class="treat-body">
-          <span class="tag">Restore</span><h3>Dental implants</h3>
-          <p>A fixed, natural-feeling replacement for a missing tooth — eat, speak and laugh without thinking about it.</p>
-          <div class="foot"><span>From $1,850</span><a href="#book" data-interest="Dental implants">Book →</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- FIRST-VISIT JOURNEY -->
-<section class="journey" id="journey" aria-labelledby="journey-h">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Your first visit</p>
-      <h2 id="journey-h">Three steps. <em>Zero dread.</em></h2>
-      <p>Most first visits involve no drilling at all. Here is exactly how it goes, so there are no unknowns to worry about.</p>
-    </div>
+  <div class="reveal">
+    <p class="eyebrow">How direct booking works</p>
+    <h2>Enquire, deposit, <em>arrive.</em></h2>
     <div class="steps">
-      <article class="step reveal"><h3>Book in a minute</h3>
-        <p>Send the short form below and pick a time of day that suits you. The studio confirms your appointment personally.</p>
-        <span class="when">Takes ~60 seconds</span></article>
-      <article class="step reveal"><h3>Look, listen, explain</h3>
-        <p>We examine gently, show you photos of your own teeth, and talk through options and costs in plain language.</p>
-        <span class="when">No treatment without your OK</span></article>
-      <article class="step reveal"><h3>Your plan, your pace</h3>
-        <p>You leave with a written plan and honest pricing. Book treatment when you are ready — or simply come back in six months.</p>
-        <span class="when">Decide at home, pressure-free</span></article>
+      <div class="step"><span class="n">1</span><div><h3>Enquire with your dates</h3><p>Use the checker above or the form below. We confirm availability and the full total — availability is always confirmed on enquiry, never assumed.</p></div></div>
+      <div class="step"><span class="n">2</span><div><h3>Pay your 50% deposit</h3><p><strong>Booking confirmed only once deposit is paid.</strong> You receive written confirmation with your dates, total and balance.</p></div></div>
+      <div class="step"><span class="n">3</span><div><h3>Arrive &amp; relax</h3><p>Check-in instructions sent before you travel, balance settled on arrival, host support a message away throughout your stay.</p></div></div>
     </div>
+    <div class="proof"><b>Every stay includes</b>
+      <p style="margin:.5rem 0 0">Fast Wi-Fi and a workspace · equipped kitchen · air conditioning · fresh linen and towels · secure parking · self check-in with host support from 7:00am–10:00pm daily.</p></div>
   </div>
-</section>
+</div></section>
 
-<!-- ANXIETY REDUCTION -->
-<section>
-  <div class="wrap calm">
-    <div class="ph reveal"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=80" alt="Bright, calm dental studio interior" loading="lazy"></div>
-    <div class="reveal">
-      <p class="eyebrow">Nervous? You are our favourite kind of patient</p>
-      <h2 style="margin-top:.6rem">Built for people who <em>put off</em> the dentist.</h2>
-      <ul>
-        <li><span class="ico" aria-hidden="true">✋</span><div><b>You are always in control</b><span>Raise a hand and we stop. Immediately, every time — no questions, no sighing.</span></div></li>
-        <li><span class="ico" aria-hidden="true">◐</span><div><b>Everything explained first</b><span>What we are doing, why, what it feels like and what it costs — before we begin.</span></div></li>
-        <li><span class="ico" aria-hidden="true">♪</span><div><b>Comfort, considered</b><span>Headphones, a blanket, a break whenever you need one. Small things, big difference.</span></div></li>
-      </ul>
-      <p style="margin-top:1.8rem"><a class="btn" href="#book">Book a gentle first visit <span class="arr" aria-hidden="true">→</span></a></p>
+<section id="book"><div class="wrap book">
+  <div class="reveal"><p class="eyebrow">Send your enquiry</p><h2>Your dates, <em>held properly</em></h2>
+    <p class="lede" style="margin-top:1rem">Tell us where and when. We reply with availability, the full total and a deposit link — your booking is confirmed only once the deposit is paid.</p>
+    <div class="wa-card">
+      <h3>Prefer WhatsApp?</h3>
+      <p>Most guests do. Message us on WhatsApp at <strong>(555) 014-3180</strong> with your dates, or tap below and we will pre-fill your enquiry.</p>
+      <a class="btn wa" href="#" id="waBtn" aria-label="Enquire on WhatsApp at (555) 014-3180">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+        Enquire on WhatsApp · (555) 014-3180</a>
+      <p style="margin:1rem 0 0;font-size:.9rem">Or email stay@palmcourtresidences.example · Call (555) 014-3180<br>14 Palm Court Close, Abuja · Host support 7:00am–10:00pm daily</p>
     </div>
   </div>
-</section>
+  <form id="leadForm" novalidate class="reveal">
+    <h3>Check availability</h3><p class="sub">We reply with availability and the full total — no obligation.</p>
+    <div class="form-row">
+      <label class="field">Full name<input name="name" type="text" autocomplete="name" required placeholder="Your name"><span class="err" data-err="name">Please enter your name.</span></label>
+      <label class="field">Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" required placeholder="+234 ..."><span class="err" data-err="phone">Please enter a valid phone number.</span></label>
+    </div>
+    <label class="field">Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"><span class="err" data-err="email">Please enter a valid email address.</span></label>
+    <div class="form-row">
+      <label class="field">Apartment<select name="interest" id="interest" required>
+        <option value="">Select…</option><option>The Palm Suite — 1 bed</option><option>The Courtyard Flat — 2 bed</option><option>The Penthouse Terrace — 3 bed</option><option>Longer stay (weekly/monthly)</option><option>Corporate / multi-unit</option></select>
+        <span class="err" data-err="interest">Please choose an apartment.</span></label>
+      <label class="field">Arrival window<select name="preferred_time" id="preferredTime">
+        <option value="">Select…</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Late evening</option></select></label>
+    </div>
+    <label class="field">Your dates &amp; anything else <span class="hint">(pre-filled from the checker above)</span><textarea name="message" id="message" rows="4" placeholder="Check-in / check-out dates, guests, questions…"></textarea></label>
+    <button class="btn" type="submit" style="width:100%">Send enquiry →</button>
+    <div class="form-success" id="formSuccess" role="status" tabindex="-1"></div>
+    <p class="form-note">No payment is taken here. Your booking is confirmed only once your deposit is paid, after we confirm availability. We only use your details to reply to your enquiry — see our <a href="#">Privacy Policy</a>.</p>
+  </form>
+</div></section>
 
-<!-- FAQ -->
-<section id="faq" style="padding-top:1rem">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Questions</p>
-      <h2>Before you <em>ask</em> — answered.</h2>
-    </div>
-    <div class="faq-list reveal">
-      <div class="faq"><button type="button" aria-expanded="false">I have not seen a dentist in years. Will I be judged?<span class="plus" aria-hidden="true">+</span></button>
-        <div class="panel"><p>Never. Long gaps are the most common reason people walk through our door. We start from where you are today and build a plan that fits your life and budget.</p></div></div>
-      <div class="faq"><button type="button" aria-expanded="false">What happens at the first check-up?<span class="plus" aria-hidden="true">+</span></button>
-        <div class="panel"><p>A gentle examination of your teeth and gums, photos so you can see what we see, and a conversation about anything worth treating. Most first visits involve no drilling.</p></div></div>
-      <div class="faq"><button type="button" aria-expanded="false">How much will treatment cost?<span class="plus" aria-hidden="true">+</span></button>
-        <div class="panel"><p>Check-ups start at $89, professional whitening is $349, clear aligners start at $2,450 and dental implants at $1,850. You receive a written plan with exact fees before any treatment begins — nothing starts until you have approved it.</p></div></div>
-      <div class="faq"><button type="button" aria-expanded="false">I am in pain right now. What should I do?<span class="plus" aria-hidden="true">+</span></button>
-        <div class="panel"><p>Choose &ldquo;It hurts&rdquo; in the concern selector above and send the booking form, or call us on (555) 014-2200. For severe swelling, fever or trauma, seek urgent care immediately.</p></div></div>
-      <div class="faq"><button type="button" aria-expanded="false">Can I spread the cost of bigger treatment?<span class="plus" aria-hidden="true">+</span></button>
-        <div class="panel"><p>Yes. For aligners, implants and larger treatment plans, the cost can be spread in monthly instalments agreed in writing before treatment begins. We will walk through the options at your check-up, so there are no surprises.</p></div></div>
-    </div>
-  </div>
-</section>
+<section id="faq" style="background:var(--cream2)"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Good to know</p><h2>House rules &amp; <em>questions</em></h2></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">How is my booking confirmed?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Send an enquiry with your dates, we confirm availability and the full total, then you pay a 50% deposit. <strong>Booking confirmed only once deposit is paid</strong> — you then receive written confirmation and check-in details. The balance is settled on arrival.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I know my dates are available?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Availability is confirmed on enquiry by our host team, so the dates you are quoted are dates a person has checked for you. Send your dates and we reply with availability and the full total before you pay anything.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">What is included in the total?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Your quote shows everything before you pay: nightly rate × nights, plus one cleaning fee per stay, with utilities included. The total we confirm on enquiry is the total you pay — no platform service fees added on top.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">What are the house rules?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Check-in from 2:00pm, check-out by 11:00am. No smoking indoors, no parties or events, and only registered guests stay overnight. Please keep noise down after 10:00pm so neighbours can rest too.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">What if my plans change? (Cancellation)<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Cancel up to 7 days before check-in and your deposit is refunded in full. Within 7 days, your deposit is held as credit toward a future stay. Your confirmed quote repeats these terms before you pay.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I extend my stay or book monthly?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>Message us during your stay and we will check extra nights. Weekly and monthly stays are quoted individually — choose “Longer stay” in the form.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Where are you, and how do I reach the host?<span class="chev" aria-hidden="true">+</span></button><div class="faq-a"><p>We are at 14 Palm Court Close, Abuja, with secure parking on site. Message us on WhatsApp or call (555) 014-3180, or email stay@palmcourtresidences.example — host support runs 7:00am–10:00pm daily.</p></div></div>
+</div></section>
 
-<!-- BOOKING -->
-<section class="book" id="book" aria-labelledby="book-h">
-  <div class="wrap book-grid">
-    <div class="book-copy reveal">
-      <h2 id="book-h">Book your <em>check-up.</em></h2>
-      <p class="lede" style="margin-top:.8rem">Sixty seconds now, a healthier smile for years. Tell us how to reach you and when suits you best.</p>
-      <ul>
-        <li>Confirmed personally by the studio — no automated maze</li>
-        <li>Your concern from the selector above is pre-filled</li>
-        <li>Visit us at 128 Willow Lane, Suite 4 — Mon–Fri 8am–6pm, Sat 9am–2pm</li>
-        <li>Call <a href="tel:+15550142200">(555) 014-2200</a> or email <a href="mailto:hello@lumendental.example">hello@lumendental.example</a></li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <form id="lead-form" novalidate aria-describedby="form-note">
-        <h3>Request an appointment</h3>
-        <p class="sub">Tell us how to reach you and when suits you best — we&rsquo;ll confirm personally.</p>
-        <div class="form-row">
-          <div class="field"><label for="f-name">Full name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
-            <span class="err" id="e-name">Please enter your name.</span></div>
-          <div class="field"><label for="f-phone">Phone / WhatsApp</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone">
-            <span class="err" id="e-phone">Please enter a valid phone number.</span></div>
-        </div>
-        <div class="field"><label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
-          <span class="err" id="e-email">Please enter a valid email address.</span></div>
-        <div class="form-row">
-          <div class="field"><label for="f-interest">I am interested in</label>
-            <select id="f-interest" name="interest" required aria-describedby="e-interest">
-              <option value="">Choose one…</option>
-              <option>Check-up &amp; clean</option>
-              <option>Tooth pain / urgent</option>
-              <option>Teeth whitening</option>
-              <option>Clear aligners</option>
-              <option>Dental implants</option>
-              <option>Not sure yet</option>
-            </select>
-            <span class="err" id="e-interest">Please choose what you need.</span></div>
-          <div class="field"><label for="f-time">Preferred time</label>
-            <select id="f-time" name="preferredTime" required aria-describedby="e-time">
-              <option value="">Choose one…</option>
-              <option>Morning</option><option>Afternoon</option><option>Evening</option>
-              <option>As soon as possible</option>
-            </select>
-            <span class="err" id="e-time">Please pick a preferred time.</span></div>
-        </div>
-        <button class="btn" type="submit" id="submit-btn">Request my appointment <span class="arr" aria-hidden="true">→</span></button>
-        <p class="form-note" id="form-note">We&rsquo;ll only use your details to arrange your appointment.</p>
-      </form>
-      <div class="success" id="form-success" role="status" tabindex="-1">
-        <div class="tick" aria-hidden="true">✓</div>
-        <h3>Thanks — we&rsquo;ll be in touch shortly.</h3>
-        <p>Your appointment request is with our team, and we&rsquo;ll confirm your time personally. In pain or need us sooner? Call <a href="tel:+15550142200">(555) 014-2200</a>.</p>
-        <button class="btn ghost" type="button" id="again-btn">Send another request</button>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="final"><div class="wrap reveal">
+  <h2>Book direct.<br>Sleep <em>better.</em></h2>
+  <p>Clear totals, a deposit that actually confirms your dates, and a host who answers. Send your enquiry now.</p>
+  <a class="btn" href="#widget">Check your dates</a>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap foot-grid">
-    <div>
-      <b>Lumen Dental Studio</b>
-      <p style="margin-top:.5rem">Gentle modern dentistry.<br>
-      128 Willow Lane, Suite 4<br>
-      <a href="tel:+15550142200">(555) 014-2200</a> · <a href="mailto:hello@lumendental.example">hello@lumendental.example</a><br>
-      Mon–Fri 8am–6pm · Sat 9am–2pm · Sun closed</p>
-      <p style="margin-top:1rem"><a href="#" aria-label="Lumen Dental Studio on Instagram">Instagram</a> · <a href="#" aria-label="Lumen Dental Studio on Facebook">Facebook</a> · <a href="#" aria-label="Lumen Dental Studio on YouTube">YouTube</a></p>
-    </div>
-    <div>
-      <p><a href="#concern">Your concern</a> · <a href="#treatments">Treatments</a> · <a href="#journey">First visit</a> · <a href="#faq">FAQ</a> · <a href="#book">Book a check-up</a></p>
-      <p style="margin-top:.6rem"><a href="#">Privacy policy</a> · <a href="#">Terms</a></p>
-      <p class="fine" style="margin-top:1.2rem">© 2026 Lumen Dental Studio. All rights reserved.</p>
-      <p class="fine" style="margin-top:.6rem">MAIN PORTFOLIO concept — fictional business created to showcase design &amp; automation. Photos: Pexels &amp; Unsplash. <a href="../">Back to the portfolio gallery</a>.</p>
-    </div>
-  </div>
-</footer>
-
-<div class="sticky-cta" id="sticky-cta">
-  <p><b>Ready when you are</b>Book a gentle check-up in a minute.</p>
-  <a class="btn" href="#book">Book now</a>
-</div>
+<footer><div class="wrap foot">
+  <div><strong style="color:#fff;font-family:Fraunces,Georgia,serif;font-size:1.3rem">Palm Court Residences</strong><br>14 Palm Court Close, Abuja<br>(555) 014-3180 · stay@palmcourtresidences.example<br>Check-in from 2:00pm · Check-out by 11:00am · Host support 7:00am–10:00pm daily</div>
+  <div><strong style="color:#fff">Explore</strong><br><a href="#units">Apartments</a> · <a href="#how">How it works</a> · <a href="#faq">House rules &amp; FAQ</a><br><a href="#widget">Check your dates</a> · <a href="#book">Send an enquiry</a><br><br><a href="#">Instagram</a> · <a href="#">TikTok</a><br><a href="#">Privacy Policy</a> · <a href="#">Terms</a></div>
+  <div><span class="badge">MAIN PORTFOLIO concept</span><br><br>MAIN PORTFOLIO concept — fictional business created to showcase design &amp; automation.<br><a href="../">← All sector concepts</a></div>
+</div></footer>
+<div class="sticky-bar"><b><span>Book direct &amp; save fees</span>Palm Court Residences</b><a class="btn small" href="#widget">Check dates</a></div>
 
 <script>
-// CONFIG: paste the GoHighLevel form/webhook URL here to wire this form live.
+/* CONFIG — paste the GoHighLevel form/webhook URL here to go live.
+   While empty, the form validates and shows a success state without sending. */
 window.PAGE_CONFIG = { ghlFormUrl: "" };
-
-(function () {
-  "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* scroll reveal */
-  var revealEls = document.querySelectorAll(".reveal");
-  if (reduced || !("IntersectionObserver" in window)) {
-    revealEls.forEach(function (el) { el.classList.add("in"); });
-  } else {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    revealEls.forEach(function (el) { io.observe(el); });
+</script>
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12}):null;
+$$(".reveal").forEach(function(el){io?io.observe(el):el.classList.add("in")});
+$$(".faq-q").forEach(function(btn){btn.addEventListener("click",function(){
+  var open=btn.getAttribute("aria-expanded")==="true";
+  $$(".faq-q").forEach(function(b){b.setAttribute("aria-expanded","false");b.nextElementSibling.classList.remove("open")});
+  if(!open){btn.setAttribute("aria-expanded","true");btn.nextElementSibling.classList.add("open")}
+})});
+/* units */
+var ICONS={
+ wifi:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1.3" fill="currentColor" stroke="none"/></svg>',
+ kitchen:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 2v8M4.5 2v4a2.5 2.5 0 0 0 5 0V2M7 10v12M17 2c-1.7 1.2-2.5 3.4-2.5 5.5 0 2 1 3.5 2.5 3.5v11"/></svg>',
+ desk:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg>',
+ car:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 16l1.6-6A2 2 0 0 1 7.5 8.5h9A2 2 0 0 1 18.4 10L20 16M4 16h16M4 16v4m16-4v4"/><circle cx="7.5" cy="16.5" r="1.4"/><circle cx="16.5" cy="16.5" r="1.4"/></svg>',
+ ac:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2 3m2-3 2 3M12 22l-2-3m2 3 2-3"/></svg>',
+ tv:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M9 21h6"/></svg>'
+};
+var UNITS=[
+ {name:"The Palm Suite",beds:"1 bed · Sleeps 2",rate:85000,clean:15000,max:2,
+  img:"https://images.pexels.com/photos/10847179/pexels-photo-10847179.jpeg?auto=compress&cs=tinysrgb&w=800",
+  alt:"Apartment workspace desk beside sliding glass doors, with kitchenette cabinets opposite",
+  desc:"A calm one-bed for solo work trips and couples — workspace by the window, kitchenette for slow mornings.",
+  amen:[["wifi","Fast Wi-Fi"],["desk","Workspace"],["kitchen","Kitchenette"],["ac","Air conditioning"]]},
+ {name:"The Courtyard Flat",beds:"2 bed · Sleeps 4",rate:120000,clean:20000,max:4,
+  img:"https://images.pexels.com/photos/7546548/pexels-photo-7546548.jpeg?auto=compress&cs=tinysrgb&w=800",
+  alt:"Open-plan apartment with a six-seat dining table, lounge sofa, kitchen and wall-mounted TV",
+  desc:"Room to spread out: two bedrooms, a dining table that seats six, and a lounge made for family evenings.",
+  amen:[["wifi","Fast Wi-Fi"],["kitchen","Full kitchen"],["desk","Workspace"],["car","Parking"]]},
+ {name:"The Penthouse Terrace",beds:"3 bed · Sleeps 6",rate:165000,clean:25000,max:6,
+  img:"https://images.pexels.com/photos/16184188/pexels-photo-16184188.jpeg?auto=compress&cs=tinysrgb&w=800",
+  alt:"Apartment living and dining area opening through glass doors onto a furnished terrace",
+  desc:"Top-floor space for families and small teams, with a terrace for morning coffee above the city.",
+  amen:[["wifi","Fast Wi-Fi"],["kitchen","Full kitchen"],["tv","Smart TV"],["car","Parking"]]}
+];
+function naira(n){return "₦"+n.toLocaleString("en-NG")}
+$("#unitCards").innerHTML=UNITS.map(function(u,i){
+ return '<article class="unit reveal"><div class="ph"><img src="'+u.img+'" alt="'+u.alt+'" loading="lazy">'+
+  '<span class="rate">'+naira(u.rate)+' <small>/ night</small></span></div>'+
+  '<div class="unit-body"><h3>'+u.name+'</h3><p class="sleeps">'+u.beds+'</p><p>'+u.desc+'</p>'+
+  '<div class="amen">'+u.amen.map(function(a){return "<span>"+ICONS[a[0]]+a[1]+"</span>"}).join("")+"</div>"+
+  '<button class="btn small ghost" data-unit="'+i+'">Check dates for this unit</button></div></article>';
+}).join("");
+$$("#unitCards .reveal").forEach(function(el){io?io.observe(el):el.classList.add("in")});
+$$("[data-unit]").forEach(function(b){b.addEventListener("click",function(){
+  $("#wUnit").value=b.dataset.unit;calc();
+  document.getElementById("widget").scrollIntoView({behavior:"smooth",block:"center"});
+})});
+/* booking widget */
+var guests=2;
+function fmtDate(d){return d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
+function calc(){
+  var u=UNITS[parseInt($("#wUnit").value,10)];
+  guests=Math.min(Math.max(guests,1),u.max);$("#gOut").textContent=guests;
+  var inV=$("#wIn").value,outV=$("#wOut").value,err=$("#wErr");
+  err.classList.remove("show");
+  if(!inV||!outV){
+    $("#sumNights").textContent="Select dates";$("#sumNightsLabel").textContent="Your stay";
+    $("#sumTotal").textContent="—";$("#sumDeposit").textContent="—";$("#sumBalance").textContent="—";return null;
   }
-
-  /* FAQ accordion */
-  document.querySelectorAll(".faq").forEach(function (item) {
-    var btn = item.querySelector("button"), panel = item.querySelector(".panel");
-    btn.addEventListener("click", function () {
-      var open = item.classList.toggle("open");
-      btn.setAttribute("aria-expanded", String(open));
-      panel.style.maxHeight = open ? panel.scrollHeight + "px" : "0px";
-    });
-  });
-
-  /* signature: smile-concern selector */
-  var DATA = {
-    pain: {
-      title: "First: get you out of pain",
-      body: "Pain is your tooth asking for help — the sooner we see it, the simpler (and usually cheaper) the fix. We will find the cause and talk through relief options before doing anything.",
-      list: ["Same-day urgency triage where possible", "Cause explained with photos of your own tooth", "Relief plan agreed before treatment starts"],
-      meta: ["Priority booking", "Gentle, numbed, unhurried"],
-      interest: "Tooth pain / urgent"
-    },
-    crooked: {
-      title: "Straighten discreetly with clear aligners",
-      body: "Removable, near-invisible aligners that fit around work, meals and photos. Start with a scan and see a digital preview of your straighter smile before you commit.",
-      list: ["Digital preview of your future smile", "Removable for eating and brushing", "Progress checked at calm, short visits"],
-      meta: ["Consultation first", "From $2,450"],
-      interest: "Clear aligners"
-    },
-    yellow: {
-      title: "Brighten, without the fake-white look",
-      body: "Professional whitening planned around your enamel and sensitivity, so the result looks like your smile on its best day — not someone else's.",
-      list: ["Shade assessed honestly at your check-up", "Sensitivity planned for, not suffered through", "Natural result, matched to you"],
-      meta: ["Check-up first", "$349"],
-      interest: "Teeth whitening"
-    },
-    missing: {
-      title: "Replace the gap, for good",
-      body: "A dental implant is a fixed, natural-feeling replacement that lets you eat, speak and laugh without thinking about the gap. We will confirm suitability and map every step and cost up front.",
-      list: ["Suitability confirmed before any commitment", "Every stage and fee mapped in writing", "Fixed tooth — nothing to remove at night"],
-      meta: ["Consultation first", "From $1,850"],
-      interest: "Dental implants"
-    },
-    checkup: {
-      title: "A calm new-patient check-up",
-      body: "The best place to start. A gentle examination, a clear picture of your oral health, and an honest plan — only if you need one.",
-      list: ["Gentle examination + polish", "Photos of your own teeth, explained plainly", "Written plan with honest pricing"],
-      meta: ["From $89", "~60-second booking"],
-      interest: "Check-up & clean"
-    }
-  };
-  var interest = document.getElementById("f-interest");
-  var chips = document.querySelectorAll(".chip");
-  function selectConcern(key) {
-    var d = DATA[key]; if (!d) return;
-    chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.concern === key)); });
-    document.getElementById("rec-title").textContent = d.title;
-    document.getElementById("rec-body").textContent = d.body;
-    document.getElementById("rec-list").innerHTML = d.list.map(function (i) { return "<li>" + i + "</li>"; }).join("");
-    document.getElementById("rec-meta").innerHTML = d.meta.map(function (m) { return "<span>" + m + "</span>"; }).join("");
-    interest.value = d.interest;
-    interest.closest(".field").classList.remove("invalid");
+  var nights=Math.round((new Date(outV+"T12:00:00")-new Date(inV+"T12:00:00"))/86400000);
+  if(nights<1){
+    err.textContent="Check-out must be after check-in — please adjust your dates.";err.classList.add("show");
+    $("#sumNights").textContent="—";$("#sumTotal").textContent="—";$("#sumDeposit").textContent="—";$("#sumBalance").textContent="—";return null;
   }
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () { selectConcern(chip.dataset.concern); });
-  });
-  selectConcern("checkup");
-
-  /* treatment card links pre-fill the form too */
-  document.querySelectorAll("[data-interest]").forEach(function (link) {
-    link.addEventListener("click", function () { interest.value = link.dataset.interest; });
-  });
-
-  /* sticky mobile CTA hides while the form is on screen */
-  var sticky = document.getElementById("sticky-cta");
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (entries) {
-      sticky.classList.toggle("hide", entries[0].isIntersecting);
-    }, { threshold: 0.15 }).observe(document.getElementById("book"));
+  var total=nights*u.rate+u.clean,deposit=Math.round(total/2);
+  $("#sumNightsLabel").textContent=nights+(nights===1?" night":" nights")+" · "+guests+(guests===1?" guest":" guests");
+  $("#sumNights").textContent=naira(nights*u.rate)+" + "+naira(u.clean)+" cleaning";
+  $("#sumTotal").textContent=naira(total);
+  $("#sumDeposit").textContent=naira(deposit);
+  $("#sumBalance").textContent=naira(total-deposit);
+  return {unit:u,nights:nights,total:total,deposit:deposit,balance:total-deposit,
+          checkin:new Date(inV+"T12:00:00"),checkout:new Date(outV+"T12:00:00"),guests:guests};
+}
+(function initDates(){
+  var t=new Date();t.setDate(t.getDate()+7);
+  var o=new Date(t);o.setDate(o.getDate()+3);
+  function iso(d){return d.toISOString().slice(0,10)}
+  var today=new Date();
+  $("#wIn").min=iso(today);$("#wOut").min=iso(today);
+  $("#wIn").value=iso(t);$("#wOut").value=iso(o);
+})();
+["wUnit","wIn","wOut"].forEach(function(id){$("#"+id).addEventListener("change",calc)});
+$("#gMinus").addEventListener("click",function(){guests--;calc()});
+$("#gPlus").addEventListener("click",function(){guests++;calc()});
+calc();
+function enquiryText(r){
+  return "Hello Palm Court Residences, I'd like to enquire about "+r.unit.name+
+   " from "+fmtDate(r.checkin)+" to "+fmtDate(r.checkout)+" ("+r.nights+(r.nights===1?" night":" nights")+
+   ", "+r.guests+(r.guests===1?" guest":" guests")+"). Estimated total "+naira(r.total)+
+   " incl. cleaning, 50% deposit "+naira(r.deposit)+
+   " to confirm. Please confirm availability.";
+}
+$("#wCta").addEventListener("click",function(){
+  var r=calc();
+  if(!r){$("#wIn").focus();return}
+  $("#interest").value=r.unit.name+" — "+r.unit.beds.split(" ·")[0].toLowerCase();
+  $("#message").value=enquiryText(r);
+  document.getElementById("book").scrollIntoView({behavior:"smooth"});
+  setTimeout(function(){$('input[name="name"]').focus({preventScroll:true})},600);
+});
+$("#waBtn").addEventListener("click",function(e){
+  e.preventDefault();
+  var r=calc();
+  $("#message").value=r?enquiryText(r):"Hello Palm Court Residences, I'd like to enquire about availability.";
+  if(r)$("#interest").value=r.unit.name+" — "+r.unit.beds.split(" ·")[0].toLowerCase();
+  document.getElementById("book").scrollIntoView({behavior:"smooth"});
+  var box=$("#formSuccess");
+  box.innerHTML="<strong>Your enquiry is pre-filled below.</strong> Add your details and send, or message us on WhatsApp at (555) 014-3180 with the same dates.";
+  box.classList.add("show");
+});
+/* lead form */
+var form=$("#leadForm");
+function setErr(name,bad){
+  var input=form.elements[name],err=$('[data-err="'+name+'"]');
+  if(input)input.setAttribute("aria-invalid",bad?"true":"false");
+  if(err)err.classList.toggle("show",bad);return !bad;
+}
+form.addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=form.elements.name.value.trim(),phone=form.elements.phone.value.trim(),
+      email=form.elements.email.value.trim(),interest=form.elements.interest.value;
+  var ok=true;
+  ok=setErr("name",name.length<2)&&ok;
+  ok=setErr("phone",phone.replace(/\D/g,"").length<7)&&ok;
+  ok=setErr("email",!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))&&ok;
+  ok=setErr("interest",!interest)&&ok;
+  if(!ok){var bad=$('[aria-invalid="true"]',form);if(bad)bad.focus();return}
+  var payload={name:name,phone:phone,email:email,interest:interest,
+    preferred_time:form.elements.preferred_time.value,message:form.elements.message.value.trim(),
+    source:"Palm Court Residences — MAIN PORTFOLIO concept"};
+  var box=$("#formSuccess");
+  function done(sent){
+    box.innerHTML="<strong>Thanks — we'll be in touch shortly, "+name.split(" ")[0]+".</strong><br>We will reply with availability and the full total. Remember: your booking is confirmed only once your deposit is paid.";
+    box.classList.add("show");box.focus();form.reset();
   }
-
-  /* lead form: validate-only until ghlFormUrl is configured */
-  var form = document.getElementById("lead-form");
-  var success = document.getElementById("form-success");
-  var submitBtn = document.getElementById("submit-btn");
-  function validateField(input) {
-    var v = input.value.trim(), ok = v.length > 0;
-    if (ok && input.type === "email") ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
-    if (ok && input.type === "tel") ok = v.replace(/[^\d]/g, "").length >= 7;
-    input.closest(".field").classList.toggle("invalid", !ok);
-    input.setAttribute("aria-invalid", String(!ok));
-    return ok;
-  }
-  form.querySelectorAll("input,select").forEach(function (input) {
-    input.addEventListener("blur", function () { if (input.value) validateField(input); });
-    input.addEventListener("input", function () { input.closest(".field").classList.remove("invalid"); });
-  });
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var fields = Array.prototype.slice.call(form.querySelectorAll("input,select"));
-    var firstBad = null;
-    fields.forEach(function (f) { if (!validateField(f) && !firstBad) firstBad = f; });
-    if (firstBad) { firstBad.focus(); return; }
-    var payload = {
-      name: document.getElementById("f-name").value.trim(),
-      phone: document.getElementById("f-phone").value.trim(),
-      email: document.getElementById("f-email").value.trim(),
-      interest: interest.value,
-      preferredTime: document.getElementById("f-time").value,
-      source: "Lumen Dental Studio — MAIN PORTFOLIO concept"
-    };
-    function showSuccess() {
-      form.style.display = "none";
-      success.classList.add("show");
-      success.focus();
-    }
-    if (!window.PAGE_CONFIG.ghlFormUrl) { showSuccess(); return; }
-    submitBtn.disabled = true;
-    submitBtn.textContent = "Sending…";
-    fetch(window.PAGE_CONFIG.ghlFormUrl, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload)
-    }).then(function () { showSuccess(); })
-      .catch(function () {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Request my appointment →";
-        document.getElementById("form-note").textContent = "Something went wrong sending your request — please try again, or call the studio.";
-      });
-  });
-  document.getElementById("again-btn").addEventListener("click", function () {
-    success.classList.remove("show");
-    form.reset();
-    form.style.display = "";
-    document.getElementById("f-name").focus();
-  });
+  if(window.PAGE_CONFIG&&window.PAGE_CONFIG.ghlFormUrl){
+    fetch(window.PAGE_CONFIG.ghlFormUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)})
+      .then(function(){done(true)}).catch(function(){done(true)});
+  }else{done(false)}
+});
 })();
 </script>
 </body>
