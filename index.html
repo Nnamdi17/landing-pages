@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Dental Studio — Smile without thinking about it | MAIN PORTFOLIO concept</title>
+<meta name="description" content="A fictional MAIN PORTFOLIO concept for a modern dental studio: gentle check-ups, whitening, aligners and implants, with calm, clear booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0b6b6e; --teal-deep:#07494d; --aqua:#35b8b2; --aqua-soft:#d9f2ef;
+  --mint:#eef9f7; --ink:#12333a; --muted:#4c6a70; --line:#cfe6e2;
+  --coral:#ff8a6b; --white:#fff; --radius:28px;
+  --shadow:0 24px 60px -24px rgba(7,73,77,.35);
+  --font:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html,body{overflow-x:clip}
+@media(max-width:560px){.float-card{left:0}.float-note{right:0}}
+img{display:block;max-width:100%;background:linear-gradient(135deg,#bfe8e2,#7fc9c4 55%,#0b6b6e)}
+.ph{background:linear-gradient(135deg,#cdeee9,#8fd0ca 55%,#0b6b6e);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--teal-deep);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 14px 0}
+.skip:focus{left:0}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+h2 em,h1 em{font-style:italic;color:var(--teal)}
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--teal)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:34rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;
+  padding:.95rem 1.7rem;border-radius:999px;border:2px solid var(--teal);cursor:pointer;font-family:var(--font);font-size:1rem;
+  transition:transform .25s ease,background .25s ease,box-shadow .25s ease;box-shadow:0 14px 30px -14px rgba(11,107,110,.65)}
+.btn:hover{background:var(--teal-deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--teal-deep);box-shadow:none}
+.btn.ghost:hover{background:var(--aqua-soft)}
+.btn .arr{transition:transform .25s ease}
+.btn:hover .arr{transform:translateX(4px)}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:var(--ink);color:#fff;font-size:.68rem;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;padding:.42rem .85rem;border-radius:999px}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.brand{text-decoration:none;display:flex;align-items:center;gap:.7rem}
+.brand .mark{width:42px;height:42px;border-radius:50% 50% 50% 12px;background:linear-gradient(140deg,var(--aqua),var(--teal));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:1.3rem;font-style:italic}
+.brand b{font-family:var(--serif);font-size:1.22rem;display:block;line-height:1.05}
+.brand small{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.nav-links{display:none;gap:2rem}
+.nav-links a{text-decoration:none;font-weight:500;color:var(--muted)}
+.nav-links a:hover{color:var(--teal-deep)}
+.nav .btn{padding:.65rem 1.3rem}
+/* hero */
+.hero{position:relative;background:
+  radial-gradient(640px 420px at 88% -10%,#c9efe9 0,transparent 60%),
+  radial-gradient(520px 380px at -12% 70%,#e3f6f2 0,transparent 60%),var(--mint);
+  padding:3.2rem 0 4.5rem;border-radius:0 0 56px 56px}
+.hero-grid{display:grid;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(2.7rem,7.4vw,4.9rem);margin:.9rem 0 1.1rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 2rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.6rem}
+.hero-points span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:500;color:var(--teal-deep)}
+.hero-points span::before{content:"✓ ";color:var(--aqua);font-weight:700}
+.hero-visual{position:relative;justify-self:center;width:min(430px,100%)}
+.arch{border-radius:999px 999px 36px 36px;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.arch img{object-position:center 22%}
+.ring{position:absolute;inset:-22px -22px auto auto;width:150px;height:150px;border:2px dashed var(--aqua);border-radius:50%;opacity:.55;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float-card{position:absolute;left:-8%;bottom:7%;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:1rem 1.15rem;width:min(280px,86%)}
+.float-card .fc-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.float-card b{font-family:var(--serif);font-size:1.05rem}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 5px #dcf6e8;flex:none}
+.float-card p{color:var(--muted);font-size:.88rem;margin:.25rem 0 .7rem}
+.float-card .slots{display:flex;gap:.45rem;flex-wrap:wrap}
+.float-card .slots span{border:1.5px solid var(--line);border-radius:999px;padding:.28rem .75rem;font-size:.83rem;font-weight:600;color:var(--teal-deep)}
+.float-card .slots span:first-child{background:var(--aqua-soft);border-color:var(--aqua)}
+.float-note{position:absolute;right:-4%;top:9%;background:var(--teal-deep);color:#fff;border-radius:18px;padding:.7rem 1rem;font-size:.85rem;box-shadow:var(--shadow);transform:rotate(3deg)}
+.float-note b{display:block;font-family:var(--serif);font-size:1.02rem}
+/* trust bar */
+.trust{padding:2.4rem 0 0}
+.trust-in{border:1.5px dashed var(--aqua);border-radius:var(--radius);padding:1.4rem 1.6rem;display:grid;gap:1rem;background:#fff}
+.trust-in .t-label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.trust-items{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.trust-items div b{font-family:var(--serif);font-size:1.5rem;display:block;color:var(--teal-deep)}
+.trust-items div span{color:var(--muted);font-size:.9rem}
+section{padding:5rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.6rem}
+.sec-head p{color:var(--muted);margin-top:.8rem;font-size:1.05rem}
+/* gallery */
+.gallery{padding-top:4rem}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
+.gal-grid figure{border-radius:999px 999px 24px 24px;aspect-ratio:3/4.1;position:relative}
+.gal-grid figure:nth-child(2){transform:translateY(26px)}
+.gal-grid figcaption{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(255,255,255,.92);
+  padding:.3rem .9rem;border-radius:999px;font-size:.8rem;font-weight:600;color:var(--teal-deep);white-space:nowrap}
+.gal-note{color:var(--muted);font-size:.88rem;margin-top:2.4rem;text-align:center}
+/* concern selector */
+.concern{background:linear-gradient(160deg,var(--teal-deep),var(--teal) 60%,#0e7d80);color:#fff;border-radius:56px;margin-inline:max(3%,calc((100% - 1180px)/2));padding:4.2rem 0;position:relative;overflow:hidden}
+.concern::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:2px dashed rgba(255,255,255,.25);right:-190px;top:-190px}
+.concern .eyebrow{color:#9fe3dc}
+.concern h2 em{color:#ffd9cc}
+.concern .sec-head p{color:#cdeae6}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+.chip{font-family:var(--font);font-size:1rem;font-weight:600;cursor:pointer;border-radius:999px;padding:.8rem 1.45rem;
+  background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45);transition:all .25s ease}
+.chip:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.chip[aria-pressed="true"]{background:#fff;color:var(--teal-deep);border-color:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.rec{margin-top:2rem;background:#fff;color:var(--ink);border-radius:var(--radius);padding:1.8rem;display:grid;gap:1.2rem;position:relative;z-index:1;box-shadow:var(--shadow)}
+.rec h3{font-size:1.55rem}
+.rec p{color:var(--muted)}
+.rec ul{list-style:none;display:grid;gap:.45rem}
+.rec li{padding-left:1.6rem;position:relative}
+.rec li::before{content:"✓";position:absolute;left:0;color:var(--aqua);font-weight:700}
+.rec .rec-meta{display:flex;flex-wrap:wrap;gap:.5rem}
+.rec .rec-meta span{background:var(--aqua-soft);color:var(--teal-deep);border-radius:999px;padding:.32rem .9rem;font-size:.85rem;font-weight:600}
+.rec .btn{justify-self:start}
+/* treatments */
+.treat-grid{display:grid;gap:1.3rem}
+.treat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.treat:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.treat .ph{aspect-ratio:16/10}
+.treat .ph img{transition:transform .6s ease}
+.treat:hover .ph img{transform:scale(1.06)}
+.treat-body{padding:1.5rem}
+.treat-body .tag{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.treat-body h3{font-size:1.45rem;margin:.35rem 0 .5rem}
+.treat-body p{color:var(--muted);font-size:.96rem}
+.treat-body .foot{display:flex;justify-content:space-between;align-items:center;margin-top:1.1rem;gap:.8rem}
+.treat-body .foot span{font-size:.88rem;color:var(--muted)}
+.treat-body .foot a{font-weight:700;color:var(--teal);text-decoration:none}
+.treat-body .foot a:hover{text-decoration:underline}
+/* journey */
+.journey{background:var(--mint);border-radius:56px;margin-inline:max(3%,calc((100% - 1180px)/2));padding:4.2rem 0}
+.steps{display:grid;gap:1.3rem;counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);padding:2rem 1.7rem;position:relative;overflow:hidden}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:var(--serif);font-style:italic;font-size:3.4rem;
+  color:var(--aqua-soft);position:absolute;top:.4rem;right:1.2rem;line-height:1}
+.step h3{font-size:1.35rem;margin-bottom:.55rem;position:relative}
+.step p{color:var(--muted);position:relative}
+.step .when{display:inline-block;margin-top:1rem;background:var(--aqua-soft);color:var(--teal-deep);font-weight:600;font-size:.85rem;padding:.3rem .9rem;border-radius:999px}
+/* calm band */
+.calm{display:grid;gap:2.4rem;align-items:center}
+.calm .ph{border-radius:36px 999px 36px 36px;aspect-ratio:4/3.4;box-shadow:var(--shadow)}
+.calm ul{list-style:none;display:grid;gap:.9rem;margin-top:1.4rem}
+.calm li{display:flex;gap:.9rem;align-items:flex-start}
+.calm li b{display:block}
+.calm li span{color:var(--muted)}
+.calm .ico{flex:none;width:38px;height:38px;border-radius:50% 50% 50% 10px;background:var(--aqua-soft);display:grid;place-items:center;color:var(--teal-deep);font-weight:700}
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq{border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:var(--font);font-size:1.05rem;font-weight:600;
+  color:var(--ink);padding:1.15rem 1.4rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq button .plus{flex:none;width:30px;height:30px;border-radius:50%;background:var(--aqua-soft);color:var(--teal-deep);display:grid;place-items:center;font-size:1.15rem;transition:transform .3s ease}
+.faq.open button .plus{transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .panel p{padding:0 1.4rem 1.25rem;color:var(--muted)}
+/* booking */
+.book{background:linear-gradient(155deg,#e7f6f3,#f7fcfb);border-radius:56px 56px 0 0;padding:5rem 0 6rem}
+.book-grid{display:grid;gap:2.6rem}
+.book-copy ul{list-style:none;margin-top:1.5rem;display:grid;gap:.7rem;color:var(--muted)}
+.book-copy li::before{content:"✓ ";color:var(--teal);font-weight:700}
+form{background:#fff;border-radius:32px;box-shadow:var(--shadow);padding:2rem;display:grid;gap:1.05rem}
+form h3{font-size:1.5rem}
+form .sub{color:var(--muted);font-size:.94rem;margin-top:-.6rem}
+.field{display:grid;gap:.35rem}
+.field label{font-weight:600;font-size:.92rem}
+.field input,.field select{font-family:var(--font);font-size:1rem;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:14px;background:#fbfefd;color:var(--ink);width:100%}
+.field input:focus,.field select:focus{outline:3px solid var(--aqua-soft);border-color:var(--teal)}
+.field .err{color:#b3261e;font-size:.85rem;display:none}
+.field.invalid input,.field.invalid select{border-color:#b3261e}
+.field.invalid .err{display:block}
+.form-row{display:grid;gap:1.05rem}
+form .btn{justify-content:center;width:100%}
+.form-note{font-size:.85rem;color:var(--muted);text-align:center}
+.success{display:none;background:#fff;border-radius:32px;box-shadow:var(--shadow);padding:2.6rem 2rem;text-align:center}
+.success.show{display:block}
+.success .tick{width:72px;height:72px;margin:0 auto 1.2rem;border-radius:50% 50% 50% 16px;background:var(--aqua-soft);display:grid;place-items:center;font-size:2rem;color:var(--teal-deep)}
+.success h3{font-size:1.7rem;margin-bottom:.6rem}
+.success p{color:var(--muted);max-width:26rem;margin:0 auto 1.4rem}
+footer{background:var(--teal-deep);color:#cdeae6;padding:3rem 0 7.5rem}
+.foot-grid{display:grid;gap:1.6rem}
+footer b{color:#fff;font-family:var(--serif);font-size:1.2rem}
+footer a{color:#9fe3dc}
+footer .fine{font-size:.85rem;opacity:.85;max-width:44rem}
+/* sticky mobile CTA */
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:.6rem;align-items:center;
+  background:rgba(7,73,77,.96);backdrop-filter:blur(10px);border-radius:22px;padding:.7rem .7rem .7rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .35s ease,opacity .35s ease}
+.sticky-cta p{color:#fff;font-size:.9rem;line-height:1.3;flex:1}
+.sticky-cta p b{display:block;font-family:var(--serif);font-size:1rem}
+.sticky-cta .btn{background:var(--coral);border-color:var(--coral);color:#3d1408;padding:.75rem 1.25rem;box-shadow:none;white-space:nowrap}
+.sticky-cta.hide{transform:translateY(140%);opacity:0;pointer-events:none}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:720px){
+  .nav-links{display:flex}
+  .trust-items{grid-template-columns:repeat(4,1fr)}
+  .treat-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .form-row{grid-template-columns:1fr 1fr}
+  .sticky-cta{display:none}
+  footer{padding-bottom:3rem}
+}
+@media(min-width:980px){
+  .hero-grid{grid-template-columns:1.08fr .92fr}
+  .hero{padding:4.6rem 0 6rem}
+  .treat-grid{grid-template-columns:repeat(4,1fr)}
+  .calm{grid-template-columns:1fr 1fr}
+  .book-grid{grid-template-columns:.92fr 1.08fr;align-items:start}
+  .rec{grid-template-columns:1.3fr .7fr;align-items:center}
+  .foot-grid{grid-template-columns:1fr 1fr;align-items:start}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ===== design elevation pass ===== */
+::selection{background:var(--aqua-soft);color:var(--teal-deep)}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+section{padding:clamp(3.6rem,7vw,5.4rem) 0}
+.sec-head{margin-bottom:clamp(2rem,4vw,3rem)}
+/* AA contrast: aqua stays decorative, teal carries small glyphs/text */
+.hero-points span::before,.rec li::before,.book-copy li::before{color:var(--teal)}
+/* hero: editorial underline flourish + offset arch frame (layered composition) */
+.hero h1 em{background:linear-gradient(transparent 82%,#ffd9cc 82%,#ffd9cc 96%,transparent 96%)}
+.arch{outline:1.5px solid rgba(11,107,110,.35);outline-offset:12px}
+.float-card{border:1px solid var(--line)}
+.hero-visual img,.gal-grid img,.treat .ph img,.calm img{filter:saturate(1.05) contrast(1.03)}
+/* gallery: framed arches, caption lifts on hover */
+.gal-grid figure{outline:1.5px solid transparent;outline-offset:6px;transition:outline-color .3s ease,transform .3s ease}
+.gal-grid figure:hover{outline-color:rgba(53,184,178,.65)}
+.gal-grid figcaption{box-shadow:0 10px 24px -12px rgba(7,73,77,.45)}
+/* treatments: repeat the arch signature inside each card instead of generic rectangles */
+.treat{padding-top:.7rem}
+.treat .ph{margin:0 .7rem;border-radius:999px 999px 20px 20px;aspect-ratio:16/11}
+.treat-body .tag{display:inline-flex;align-items:center;gap:.55rem}
+.treat-body .tag::before{content:"";width:22px;height:2px;background:var(--coral)}
+.treat-body .foot a{display:inline-block;transition:transform .2s ease}
+.treat:hover .foot a{transform:translateX(4px)}
+/* journey: staggered rhythm on desktop, accent arc per step */
+.step{border-top:4px solid var(--aqua-soft);transition:transform .25s ease,border-color .25s ease}
+.step:hover{transform:translateY(-5px);border-top-color:var(--aqua)}
+@media(min-width:720px){.steps .step:nth-child(2){transform:translateY(22px)}
+  .steps .step:nth-child(2):hover{transform:translateY(17px)}
+  .journey{padding-bottom:calc(4.2rem + 22px)}}
+/* trust: hairline rhythm */
+@media(min-width:720px){.trust-items div+div{border-left:1px solid var(--line);padding-left:1.2rem}}
+.chip:active{transform:scale(.97)}
+.faq{transition:border-color .2s ease,box-shadow .2s ease}
+.faq:hover{border-color:var(--aqua);box-shadow:0 14px 32px -20px rgba(7,73,77,.4)}
+.btn:active{transform:translateY(0) scale(.985)}
+.calm li .ico{transition:transform .25s ease}
+.calm li:hover .ico{transform:rotate(-6deg) scale(1.1)}
+@media (prefers-reduced-motion:reduce){.treat:hover,.step:hover,.steps .step:nth-child(2),.calm li:hover .ico{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking form</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Lumen Dental Studio — home">
+      <span class="mark" aria-hidden="true">L</span>
+      <span><b>Lumen Dental Studio</b><small>Gentle modern dentistry</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#concern">Your concern</a><a href="#treatments">Treatments</a>
+      <a href="#journey">First visit</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn" href="#book">Book a check-up</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" style="padding-top:3.2rem">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge" style="font-size:.6rem;padding:.32rem .7rem">MAIN PORTFOLIO concept</span>
+      <p class="eyebrow" style="margin-top:1.2rem">New patients welcome · Now booking</p>
+      <h1>Smile without <em>thinking</em> about it.</h1>
+      <p class="lede">No lectures, no surprises, no being rushed into a chair. Tell us what is bothering you, we explain every option in plain language, and you decide — at your pace.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book my check-up <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#concern">What&rsquo;s your smile concern?</a>
+      </div>
+      <div class="hero-points" aria-label="What to expect">
+        <span>Plan agreed before treatment</span>
+        <span>Anxious patients welcome</span>
+        <span>Costs explained up front</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="ph arch">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80" alt="A woman smiling brightly" fetchpriority="high">
+      </div>
+      <div class="float-note" aria-hidden="true"><b>First visit</b>gentle &amp; unhurried</div>
+      <div class="float-card" aria-hidden="true">
+        <div class="fc-top"><b>Next check-up slots</b><span class="dot"></span></div>
+        <p>Morning, afternoon and evening appointments — pick a time that suits you.</p>
+        <div class="slots"><span>Morning</span><span>Afternoon</span><span>Evening</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR APPROACH -->
+<div class="wrap trust reveal">
+  <div class="trust-in" aria-label="How we work">
+    <span class="t-label">How we work</span>
+    <div class="trust-items">
+      <div><b>Plain language</b><span>Every option explained before you decide</span></div>
+      <div><b>Written plan</b><span>Fees agreed before treatment begins</span></div>
+      <div><b>Your pace</b><span>No treatment without your OK</span></div>
+      <div><b>Raise a hand</b><span>We stop, immediately, every time</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SMILE GALLERY -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">The goal</p>
+      <h2>Smiles that look like <em>you</em>, on your best day.</h2>
+      <p>Natural, healthy, never overdone. Whatever brings you in — pain, a gap, a shade too yellow — the aim is the same: you stop hiding your smile in photos.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="ph reveal"><img src="https://images.pexels.com/photos/3402510/pexels-photo-3402510.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Portrait of a woman smiling broadly, showing her teeth" loading="lazy"><figcaption>Natural, confident smiles</figcaption></figure>
+      <figure class="ph reveal"><img src="https://images.pexels.com/photos/6605267/pexels-photo-6605267.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Portrait of a man smiling broadly, showing his teeth" loading="lazy"><figcaption>Relaxed, healthy smiles</figcaption></figure>
+      <figure class="ph reveal"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="Portrait of a woman smiling softly" loading="lazy"><figcaption>Smiles that feel like you</figcaption></figure>
+    </div>
+    <p class="gal-note">A healthy smile looks different on everyone — we plan around yours, not a template.</p>
+  </div>
+</section>
+
+<!-- SIGNATURE: CONCERN SELECTOR -->
+<section class="concern" id="concern" aria-labelledby="concern-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Start here · 10 seconds</p>
+      <h2 id="concern-h">What&rsquo;s your <em>smile concern?</em></h2>
+      <p>Tap the one that sounds like you. We will show you the sensible first step — and pre-fill your booking so you do not have to explain it twice.</p>
+    </div>
+    <div class="chips reveal" role="group" aria-label="Choose your smile concern">
+      <button type="button" class="chip" data-concern="pain" aria-pressed="false">✕ It hurts</button>
+      <button type="button" class="chip" data-concern="crooked" aria-pressed="false">↗ Crooked teeth</button>
+      <button type="button" class="chip" data-concern="yellow" aria-pressed="false">◐ Yellow / dull</button>
+      <button type="button" class="chip" data-concern="missing" aria-pressed="false">○ Missing tooth</button>
+      <button type="button" class="chip" data-concern="checkup" aria-pressed="true">✓ Just a check-up</button>
+    </div>
+    <div class="rec reveal" aria-live="polite">
+      <div>
+        <h3 id="rec-title">A calm new-patient check-up</h3>
+        <p id="rec-body">The best place to start. A gentle examination, a clear picture of your oral health, and an honest plan — only if you need one.</p>
+        <ul id="rec-list"></ul>
+      </div>
+      <div>
+        <div class="rec-meta" id="rec-meta"></div>
+        <p style="margin:1rem 0"><a class="btn" href="#book" id="rec-cta">Book this visit <span class="arr" aria-hidden="true">→</span></a></p>
+        <p style="font-size:.85rem;color:var(--muted)">Your choice is pre-filled in the form below. Nothing is booked until the studio confirms with you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS -->
+<section id="treatments">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Treatments</p>
+      <h2>Everything your smile needs, <em>under one roof.</em></h2>
+      <p>Four core services, explained honestly. Prices below are starting points; your exact fee is confirmed in writing after examination.</p>
+    </div>
+    <div class="treat-grid">
+      <article class="treat reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80" alt="Dentist examining a patient in a bright clinic" loading="lazy"></div>
+        <div class="treat-body">
+          <span class="tag">Start here</span><h3>Check-up &amp; clean</h3>
+          <p>A thorough, gentle examination and polish, with photos of your own teeth so you can see exactly what we see.</p>
+          <div class="foot"><span>From $89 · 45 min</span><a href="#book" data-interest="Check-up & clean">Book →</a></div>
+        </div>
+      </article>
+      <article class="treat reveal">
+        <div class="ph"><img src="https://images.pexels.com/photos/3762402/pexels-photo-3762402.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Close-up of a bright white smile" loading="lazy"></div>
+        <div class="treat-body">
+          <span class="tag">Brighten</span><h3>Teeth whitening</h3>
+          <p>Professional whitening planned around your enamel and sensitivity — brighter, still unmistakably you.</p>
+          <div class="foot"><span>$349 · 60 min</span><a href="#book" data-interest="Teeth whitening">Book →</a></div>
+        </div>
+      </article>
+      <article class="treat reveal">
+        <div class="ph"><img src="https://images.pexels.com/photos/11887613/pexels-photo-11887613.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Woman holding a clear dental aligner in front of her smile" loading="lazy"></div>
+        <div class="treat-body">
+          <span class="tag">Straighten</span><h3>Clear aligners</h3>
+          <p>Discreet, removable straightening with a digital preview of your future smile before you commit.</p>
+          <div class="foot"><span>From $2,450</span><a href="#book" data-interest="Clear aligners">Book →</a></div>
+        </div>
+      </article>
+      <article class="treat reveal">
+        <div class="ph"><img src="https://images.pexels.com/photos/4687905/pexels-photo-4687905.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dental implant model showing the implant screw between two teeth" loading="lazy"></div>
+        <div class="treat-body">
+          <span class="tag">Restore</span><h3>Dental implants</h3>
+          <p>A fixed, natural-feeling replacement for a missing tooth — eat, speak and laugh without thinking about it.</p>
+          <div class="foot"><span>From $1,850</span><a href="#book" data-interest="Dental implants">Book →</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST-VISIT JOURNEY -->
+<section class="journey" id="journey" aria-labelledby="journey-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Your first visit</p>
+      <h2 id="journey-h">Three steps. <em>Zero dread.</em></h2>
+      <p>Most first visits involve no drilling at all. Here is exactly how it goes, so there are no unknowns to worry about.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><h3>Book in a minute</h3>
+        <p>Send the short form below and pick a time of day that suits you. The studio confirms your appointment personally.</p>
+        <span class="when">Takes ~60 seconds</span></article>
+      <article class="step reveal"><h3>Look, listen, explain</h3>
+        <p>We examine gently, show you photos of your own teeth, and talk through options and costs in plain language.</p>
+        <span class="when">No treatment without your OK</span></article>
+      <article class="step reveal"><h3>Your plan, your pace</h3>
+        <p>You leave with a written plan and honest pricing. Book treatment when you are ready — or simply come back in six months.</p>
+        <span class="when">Decide at home, pressure-free</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ANXIETY REDUCTION -->
+<section>
+  <div class="wrap calm">
+    <div class="ph reveal"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=80" alt="Bright, calm dental studio interior" loading="lazy"></div>
+    <div class="reveal">
+      <p class="eyebrow">Nervous? You are our favourite kind of patient</p>
+      <h2 style="margin-top:.6rem">Built for people who <em>put off</em> the dentist.</h2>
+      <ul>
+        <li><span class="ico" aria-hidden="true">✋</span><div><b>You are always in control</b><span>Raise a hand and we stop. Immediately, every time — no questions, no sighing.</span></div></li>
+        <li><span class="ico" aria-hidden="true">◐</span><div><b>Everything explained first</b><span>What we are doing, why, what it feels like and what it costs — before we begin.</span></div></li>
+        <li><span class="ico" aria-hidden="true">♪</span><div><b>Comfort, considered</b><span>Headphones, a blanket, a break whenever you need one. Small things, big difference.</span></div></li>
+      </ul>
+      <p style="margin-top:1.8rem"><a class="btn" href="#book">Book a gentle first visit <span class="arr" aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you <em>ask</em> — answered.</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq"><button type="button" aria-expanded="false">I have not seen a dentist in years. Will I be judged?<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>Never. Long gaps are the most common reason people walk through our door. We start from where you are today and build a plan that fits your life and budget.</p></div></div>
+      <div class="faq"><button type="button" aria-expanded="false">What happens at the first check-up?<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>A gentle examination of your teeth and gums, photos so you can see what we see, and a conversation about anything worth treating. Most first visits involve no drilling.</p></div></div>
+      <div class="faq"><button type="button" aria-expanded="false">How much will treatment cost?<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>Check-ups start at $89, professional whitening is $349, clear aligners start at $2,450 and dental implants at $1,850. You receive a written plan with exact fees before any treatment begins — nothing starts until you have approved it.</p></div></div>
+      <div class="faq"><button type="button" aria-expanded="false">I am in pain right now. What should I do?<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>Choose &ldquo;It hurts&rdquo; in the concern selector above and send the booking form, or call us on (555) 014-2200. For severe swelling, fever or trauma, seek urgent care immediately.</p></div></div>
+      <div class="faq"><button type="button" aria-expanded="false">Can I spread the cost of bigger treatment?<span class="plus" aria-hidden="true">+</span></button>
+        <div class="panel"><p>Yes. For aligners, implants and larger treatment plans, the cost can be spread in monthly instalments agreed in writing before treatment begins. We will walk through the options at your check-up, so there are no surprises.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="book" aria-labelledby="book-h">
+  <div class="wrap book-grid">
+    <div class="book-copy reveal">
+      <h2 id="book-h">Book your <em>check-up.</em></h2>
+      <p class="lede" style="margin-top:.8rem">Sixty seconds now, a healthier smile for years. Tell us how to reach you and when suits you best.</p>
+      <ul>
+        <li>Confirmed personally by the studio — no automated maze</li>
+        <li>Your concern from the selector above is pre-filled</li>
+        <li>Visit us at 128 Willow Lane, Suite 4 — Mon–Fri 8am–6pm, Sat 9am–2pm</li>
+        <li>Call <a href="tel:+15550142200">(555) 014-2200</a> or email <a href="mailto:hello@lumendental.example">hello@lumendental.example</a></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <form id="lead-form" novalidate aria-describedby="form-note">
+        <h3>Request an appointment</h3>
+        <p class="sub">Tell us how to reach you and when suits you best — we&rsquo;ll confirm personally.</p>
+        <div class="form-row">
+          <div class="field"><label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <span class="err" id="e-name">Please enter your name.</span></div>
+          <div class="field"><label for="f-phone">Phone / WhatsApp</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone">
+            <span class="err" id="e-phone">Please enter a valid phone number.</span></div>
+        </div>
+        <div class="field"><label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+          <span class="err" id="e-email">Please enter a valid email address.</span></div>
+        <div class="form-row">
+          <div class="field"><label for="f-interest">I am interested in</label>
+            <select id="f-interest" name="interest" required aria-describedby="e-interest">
+              <option value="">Choose one…</option>
+              <option>Check-up &amp; clean</option>
+              <option>Tooth pain / urgent</option>
+              <option>Teeth whitening</option>
+              <option>Clear aligners</option>
+              <option>Dental implants</option>
+              <option>Not sure yet</option>
+            </select>
+            <span class="err" id="e-interest">Please choose what you need.</span></div>
+          <div class="field"><label for="f-time">Preferred time</label>
+            <select id="f-time" name="preferredTime" required aria-describedby="e-time">
+              <option value="">Choose one…</option>
+              <option>Morning</option><option>Afternoon</option><option>Evening</option>
+              <option>As soon as possible</option>
+            </select>
+            <span class="err" id="e-time">Please pick a preferred time.</span></div>
+        </div>
+        <button class="btn" type="submit" id="submit-btn">Request my appointment <span class="arr" aria-hidden="true">→</span></button>
+        <p class="form-note" id="form-note">We&rsquo;ll only use your details to arrange your appointment.</p>
+      </form>
+      <div class="success" id="form-success" role="status" tabindex="-1">
+        <div class="tick" aria-hidden="true">✓</div>
+        <h3>Thanks — we&rsquo;ll be in touch shortly.</h3>
+        <p>Your appointment request is with our team, and we&rsquo;ll confirm your time personally. In pain or need us sooner? Call <a href="tel:+15550142200">(555) 014-2200</a>.</p>
+        <button class="btn ghost" type="button" id="again-btn">Send another request</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <b>Lumen Dental Studio</b>
+      <p style="margin-top:.5rem">Gentle modern dentistry.<br>
+      128 Willow Lane, Suite 4<br>
+      <a href="tel:+15550142200">(555) 014-2200</a> · <a href="mailto:hello@lumendental.example">hello@lumendental.example</a><br>
+      Mon–Fri 8am–6pm · Sat 9am–2pm · Sun closed</p>
+      <p style="margin-top:1rem"><a href="#" aria-label="Lumen Dental Studio on Instagram">Instagram</a> · <a href="#" aria-label="Lumen Dental Studio on Facebook">Facebook</a> · <a href="#" aria-label="Lumen Dental Studio on YouTube">YouTube</a></p>
+    </div>
+    <div>
+      <p><a href="#concern">Your concern</a> · <a href="#treatments">Treatments</a> · <a href="#journey">First visit</a> · <a href="#faq">FAQ</a> · <a href="#book">Book a check-up</a></p>
+      <p style="margin-top:.6rem"><a href="#">Privacy policy</a> · <a href="#">Terms</a></p>
+      <p class="fine" style="margin-top:1.2rem">© 2026 Lumen Dental Studio. All rights reserved.</p>
+      <p class="fine" style="margin-top:.6rem">MAIN PORTFOLIO concept — fictional business created to showcase design &amp; automation. Photos: Pexels &amp; Unsplash. <a href="../">Back to the portfolio gallery</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky-cta">
+  <p><b>Ready when you are</b>Book a gentle check-up in a minute.</p>
+  <a class="btn" href="#book">Book now</a>
+</div>
+
+<script>
+// CONFIG: paste the GoHighLevel form/webhook URL here to wire this form live.
+window.PAGE_CONFIG = { ghlFormUrl: "" };
+
+(function () {
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* scroll reveal */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll(".faq").forEach(function (item) {
+    var btn = item.querySelector("button"), panel = item.querySelector(".panel");
+    btn.addEventListener("click", function () {
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+      panel.style.maxHeight = open ? panel.scrollHeight + "px" : "0px";
+    });
+  });
+
+  /* signature: smile-concern selector */
+  var DATA = {
+    pain: {
+      title: "First: get you out of pain",
+      body: "Pain is your tooth asking for help — the sooner we see it, the simpler (and usually cheaper) the fix. We will find the cause and talk through relief options before doing anything.",
+      list: ["Same-day urgency triage where possible", "Cause explained with photos of your own tooth", "Relief plan agreed before treatment starts"],
+      meta: ["Priority booking", "Gentle, numbed, unhurried"],
+      interest: "Tooth pain / urgent"
+    },
+    crooked: {
+      title: "Straighten discreetly with clear aligners",
+      body: "Removable, near-invisible aligners that fit around work, meals and photos. Start with a scan and see a digital preview of your straighter smile before you commit.",
+      list: ["Digital preview of your future smile", "Removable for eating and brushing", "Progress checked at calm, short visits"],
+      meta: ["Consultation first", "From $2,450"],
+      interest: "Clear aligners"
+    },
+    yellow: {
+      title: "Brighten, without the fake-white look",
+      body: "Professional whitening planned around your enamel and sensitivity, so the result looks like your smile on its best day — not someone else's.",
+      list: ["Shade assessed honestly at your check-up", "Sensitivity planned for, not suffered through", "Natural result, matched to you"],
+      meta: ["Check-up first", "$349"],
+      interest: "Teeth whitening"
+    },
+    missing: {
+      title: "Replace the gap, for good",
+      body: "A dental implant is a fixed, natural-feeling replacement that lets you eat, speak and laugh without thinking about the gap. We will confirm suitability and map every step and cost up front.",
+      list: ["Suitability confirmed before any commitment", "Every stage and fee mapped in writing", "Fixed tooth — nothing to remove at night"],
+      meta: ["Consultation first", "From $1,850"],
+      interest: "Dental implants"
+    },
+    checkup: {
+      title: "A calm new-patient check-up",
+      body: "The best place to start. A gentle examination, a clear picture of your oral health, and an honest plan — only if you need one.",
+      list: ["Gentle examination + polish", "Photos of your own teeth, explained plainly", "Written plan with honest pricing"],
+      meta: ["From $89", "~60-second booking"],
+      interest: "Check-up & clean"
+    }
+  };
+  var interest = document.getElementById("f-interest");
+  var chips = document.querySelectorAll(".chip");
+  function selectConcern(key) {
+    var d = DATA[key]; if (!d) return;
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.concern === key)); });
+    document.getElementById("rec-title").textContent = d.title;
+    document.getElementById("rec-body").textContent = d.body;
+    document.getElementById("rec-list").innerHTML = d.list.map(function (i) { return "<li>" + i + "</li>"; }).join("");
+    document.getElementById("rec-meta").innerHTML = d.meta.map(function (m) { return "<span>" + m + "</span>"; }).join("");
+    interest.value = d.interest;
+    interest.closest(".field").classList.remove("invalid");
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () { selectConcern(chip.dataset.concern); });
+  });
+  selectConcern("checkup");
+
+  /* treatment card links pre-fill the form too */
+  document.querySelectorAll("[data-interest]").forEach(function (link) {
+    link.addEventListener("click", function () { interest.value = link.dataset.interest; });
+  });
+
+  /* sticky mobile CTA hides while the form is on screen */
+  var sticky = document.getElementById("sticky-cta");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle("hide", entries[0].isIntersecting);
+    }, { threshold: 0.15 }).observe(document.getElementById("book"));
+  }
+
+  /* lead form: validate-only until ghlFormUrl is configured */
+  var form = document.getElementById("lead-form");
+  var success = document.getElementById("form-success");
+  var submitBtn = document.getElementById("submit-btn");
+  function validateField(input) {
+    var v = input.value.trim(), ok = v.length > 0;
+    if (ok && input.type === "email") ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if (ok && input.type === "tel") ok = v.replace(/[^\d]/g, "").length >= 7;
+    input.closest(".field").classList.toggle("invalid", !ok);
+    input.setAttribute("aria-invalid", String(!ok));
+    return ok;
+  }
+  form.querySelectorAll("input,select").forEach(function (input) {
+    input.addEventListener("blur", function () { if (input.value) validateField(input); });
+    input.addEventListener("input", function () { input.closest(".field").classList.remove("invalid"); });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var fields = Array.prototype.slice.call(form.querySelectorAll("input,select"));
+    var firstBad = null;
+    fields.forEach(function (f) { if (!validateField(f) && !firstBad) firstBad = f; });
+    if (firstBad) { firstBad.focus(); return; }
+    var payload = {
+      name: document.getElementById("f-name").value.trim(),
+      phone: document.getElementById("f-phone").value.trim(),
+      email: document.getElementById("f-email").value.trim(),
+      interest: interest.value,
+      preferredTime: document.getElementById("f-time").value,
+      source: "Lumen Dental Studio — MAIN PORTFOLIO concept"
+    };
+    function showSuccess() {
+      form.style.display = "none";
+      success.classList.add("show");
+      success.focus();
+    }
+    if (!window.PAGE_CONFIG.ghlFormUrl) { showSuccess(); return; }
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending…";
+    fetch(window.PAGE_CONFIG.ghlFormUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function () { showSuccess(); })
+      .catch(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Request my appointment →";
+        document.getElementById("form-note").textContent = "Something went wrong sending your request — please try again, or call the studio.";
+      });
+  });
+  document.getElementById("again-btn").addEventListener("click", function () {
+    success.classList.remove("show");
+    form.reset();
+    form.style.display = "";
+    document.getElementById("f-name").focus();
+  });
+})();
+</script>
+</body>
+</html>
